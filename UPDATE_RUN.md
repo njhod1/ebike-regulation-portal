@@ -25,8 +25,7 @@ The five guide pages (`/is-my-ebike-legal`, `/ebike-age-limits`, `/illegal-ebike
 
 ## Standing checklist
 - Verify every "in force" legal threshold against the current version of the legislation, not news. (We once published NSW's 250W limit as in force from 1 Mar 2026; the Road Rules still allow 500W until 28 Feb 2029.)
-- Open leads: NSW minimum-age decision; SA e-scooter/PMD review findings; Victorian petition #758 and Energy Safe Victoria battery decision; WA Ride Safe legislation and City of Perth e-scooter hire; QLD assurance scheme (verifier list, any start-date statement); NT (no reform found to mid-Nov 2026); ACCC national e-bike standard.
-- Dated items to fix when they pass: the flyer's ACCC line and the federal notice on every state ("closing 30 Nov 2026" becomes "closed 30 Nov 2026, recommendations due early 2027"); the flyer "current as at" month.
+- Open leads: NSW minimum-age decision; SA e-scooter/PMD review findings; Victorian petition #758 and Energy Safe Victoria battery decision; WA Ride Safe legislation and City of Perth e-scooter hire; QLD assurance scheme (verifier list, any start-date statement); NT (no reform found to mid-Nov 2026); ACCC national e-bike standard (consultation closed 30 Nov 2026; recommendations due early 2027).
 - Run roughly monthly. In between, check Search Console for the queries people use.
 
 ## Stop conditions
