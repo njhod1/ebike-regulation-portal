@@ -33,7 +33,7 @@ export const qld = {
     {
       date: '1 Jul 2026',
       color: 'red',
-      text: '<strong>Stage 1 in force.</strong> Police can now <strong>seize, impound and destroy</strong> non-compliant e-bikes on the spot ($621 fine). Footpath speed limit drops to <strong>12 km/h</strong> (25 km/h on shared paths except 12 km/h when passing pedestrians). The <strong>0.05 BAC drink-riding</strong> rule and random breath testing now apply. Parents can be fined if a child under 16 rides illegally.',
+      text: '<strong>Stage 1 in force.</strong> Police can now <strong>seize, impound and destroy</strong> non-compliant e-bikes on the spot. Footpath speed limit drops to <strong>12 km/h</strong> (25 km/h on shared paths except 12 km/h when passing pedestrians). The <strong>0.05 BAC drink-riding</strong> rule and random breath testing now apply. Parents can be fined if a child under 16 rides illegally.',
     },
     {
       date: '31 Aug 2026',
@@ -81,7 +81,6 @@ export const qld = {
   },
 
   penalties: [
-    { label: 'Non-Compliant Device', cost: '$621', desc: 'On-the-spot fine for riding an illegal e-bike (from 1 Jul 2026)' },
     { label: 'Footpath Speeding', cost: '$345–$1,986', desc: 'Exceeding the 12 km/h footpath speed limit' },
     { label: 'Drink Riding', cost: 'Up to $6,908', desc: '0.05 BAC limit now applies; random breath testing active' },
     { label: 'No Helmet', cost: '$518', desc: 'Approved helmet is mandatory for all riders' },
