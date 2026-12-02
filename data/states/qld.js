@@ -61,7 +61,7 @@ export const qld = {
   seizure: {
     show: true,
     billName: 'Transport Operations (Road Use Management) Act amendments 2026',
-    description: 'from 1 July 2026, Queensland Police can <strong>seize, impound and destroy</strong> any e-bike or personal mobility device that clearly does not meet the legal standard. Officers can issue a <strong>$621 on-the-spot fine</strong>. Devices are assessed against the 250W motor limit and 25 km/h cut-off requirement.',
+    description: 'from 1 July 2026, Queensland Police can <strong>seize, impound and destroy</strong> any e-bike or personal mobility device that clearly does not meet the legal standard. Devices are assessed against the 250W motor limit and 25 km/h cut-off requirement.',
   },
 
   realRisk: {
