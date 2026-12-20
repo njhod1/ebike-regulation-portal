@@ -1,6 +1,8 @@
 name: Check sources
 # Weekly: are cited pages still live, and do they still show the quotes our facts rely on?
 # A failed scheduled run emails the repo owner. Detection only; fixes go through a PR.
+# Known bot-blocked sites (data/facts/bot-blocked.js) and PDFs are listed as "needs a manual look"
+# and never fail the run; they are rechecked in Chrome on the owner's PC (UPDATE_RUN.md).
 # No npm install: the checker uses only Node built-ins, so a run takes well under a minute.
 on:
   schedule:
