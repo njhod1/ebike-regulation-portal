@@ -2,9 +2,10 @@ import Link from 'next/link'
 import GuideShell from '@/components/guides/GuideShell'
 import LegalityChecker from '@/components/guides/LegalityChecker'
 import { ALL_STATES } from '@/data/index.js'
+import { REVIEW_YEAR } from '@/lib/site'
 
 const PATH = '/is-my-ebike-legal'
-const TITLE = 'Is My E-Bike Legal in Australia? 2026 Rules by State'
+const TITLE = 'Is My E-Bike Legal in Australia? ' + REVIEW_YEAR + ' Rules by State'
 const DESCRIPTION = 'Is your e-bike (ebike) legal or illegal? The four checks, what makes an e-bike illegal, and the power and speed limits in every Australian state.'
 
 export const metadata = {

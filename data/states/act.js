@@ -1,3 +1,4 @@
+import { REVIEW_YEAR } from '../../lib/site.js'
 export const act = {
   name: 'Australian Capital Territory',
   slug: 'act',
@@ -5,7 +6,7 @@ export const act = {
   summary: '250W limit. No minimum age. Extensive shared path network in Canberra.',
 
   seo: {
-    title: 'Is My E-Bike Legal in the ACT? 2026 Rules & Shared Paths',
+    title: 'Is My E-Bike Legal in the ACT? ' + REVIEW_YEAR + ' Rules & Shared Paths',
     description: 'Is your e-bike legal in the ACT? 250W limit, no minimum age, Canberra shared path rules, illegal e-bike penalties and what parents risk.',
     canonicalPath: '/act',
     ogImage: '/og-preview.png',

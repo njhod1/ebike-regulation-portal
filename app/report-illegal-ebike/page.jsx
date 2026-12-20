@@ -1,9 +1,10 @@
 import Link from 'next/link'
 import GuideShell from '@/components/guides/GuideShell'
 import { ALL_STATES } from '@/data/index.js'
+import { REVIEW_YEAR } from '@/lib/site'
 
 const PATH = '/report-illegal-ebike'
-const TITLE = 'How to Report an Illegal E-Bike or Dangerous Rider (2026)'
+const TITLE = 'How to Report an Illegal E-Bike or Dangerous Rider (' + REVIEW_YEAR + ')'
 const DESCRIPTION = 'Who to contact about an illegal or dangerously ridden e-bike in each Australian state: police non-emergency lines, online reports, Crime Stoppers and consumer affairs.'
 
 export const metadata = {

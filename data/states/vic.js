@@ -1,3 +1,4 @@
+import { REVIEW_YEAR } from '../../lib/site.js'
 export const vic = {
   name: 'Victoria',
   slug: 'vic',
@@ -5,7 +6,7 @@ export const vic = {
   summary: '250W limit, adults not allowed on footpaths. Children under 13 only.',
 
   seo: {
-    title: 'Is My E-Bike Legal in Victoria? 2026 Rules & Footpath Laws',
+    title: 'Is My E-Bike Legal in Victoria? ' + REVIEW_YEAR + ' Rules & Footpath Laws',
     description: 'Is your e-bike legal in Victoria? 250W limit, 25 km/h cut-off, EN 15194, footpath rules for adults and children, illegal e-bike penalties and what parents risk.',
     canonicalPath: '/vic',
     ogImage: '/og-preview.png',

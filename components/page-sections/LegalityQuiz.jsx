@@ -55,7 +55,7 @@ export default function LegalityQuiz({ quiz, stateName }) {
           <>
             <CheckCircle2 className="text-emerald-500 mx-auto mb-4" size={64} />
             <h3 className="text-3xl font-black text-emerald-900 uppercase tracking-tighter mb-2">Likely Compliant</h3>
-            <p className="text-emerald-800 font-medium mb-6">Your bike meets the primary {stateName} road standards for 2026.</p>
+            <p className="text-emerald-800 font-medium mb-6">Your bike meets the primary {stateName} road standards we check.</p>
           </>
         ) : (
           <>
