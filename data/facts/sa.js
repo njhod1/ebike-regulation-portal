@@ -17,7 +17,15 @@ export const saFacts = {
       publisher: "South Australian Legislation",
       title: "Australian Road Rules (SA)",
       tier: "primary",
-      accessed_on: null
+      accessed_on: "2026-12-20"
+    },
+    {
+      id: "src.cth.adr-definitions",
+      url: "https://www.legislation.gov.au/F2005L03850/2025-12-06/2025-12-06/text/original/epub/OEBPS/document_1/document_1.html",
+      publisher: "Federal Register of Legislation",
+      title: "Vehicle Standard (Australian Design Rule – Definitions and Vehicle Categories) 2005 (Cth), compilation C16 (6 Dec 2025)",
+      tier: "primary",
+      accessed_on: "2026-12-20"
     },
     {
       id: "src.sa.riding-power-assisted-bicycle",
@@ -37,7 +45,16 @@ export const saFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.sa.australian-road-rules"
+          id: "src.sa.australian-road-rules",
+          quote: "power assisted pedal cycle (within the meaning of vehicle standards determined under the"
+        },
+        {
+          id: "src.cth.adr-definitions",
+          quote: "means an electrically-powered pedal cycle with a maximum continuous rated power of 250W"
+        },
+        {
+          id: "src.cth.adr-definitions",
+          quote: "with a combined maximum power output not exceeding 200 watts"
         },
         {
           id: "src.sa.riding-power-assisted-bicycle",
@@ -56,7 +73,12 @@ export const saFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.sa.australian-road-rules"
+          id: "src.cth.adr-definitions",
+          quote: "the cycle reaches a speed of 25 km/h"
+        },
+        {
+          id: "src.cth.adr-definitions",
+          quote: "the cyclist is not pedalling and the travel speed exceeds 6km/h"
         },
         {
           id: "src.sa.riding-power-assisted-bicycle",
