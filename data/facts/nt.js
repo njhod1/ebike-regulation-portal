@@ -13,11 +13,19 @@ export const ntFacts = {
   sources: [
     {
       id: "src.nt.traffic-regulations-1999",
-      url: "https://legislation.nt.gov.au/en/Subordinate-Legislation/Traffic-Regulations-1999-SL-37",
+      url: "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12346",
       publisher: "NT Legislation",
-      title: "Traffic Regulations 1999 (NT)",
+      title: "Traffic Regulations 1999 (NT), Schedule 3: Australian Road Rules (reprint REPT009R1)",
       tier: "primary",
-      accessed_on: null
+      accessed_on: "2026-12-20"
+    },
+    {
+      id: "src.cth.adr-definitions",
+      url: "https://www.legislation.gov.au/F2005L03850/2025-12-06/2025-12-06/text/original/epub/OEBPS/document_1/document_1.html",
+      publisher: "Federal Register of Legislation",
+      title: "Vehicle Standard (Australian Design Rule – Definitions and Vehicle Categories) 2005 (Cth), compilation C16 (6 Dec 2025)",
+      tier: "primary",
+      accessed_on: "2026-12-20"
     },
     {
       id: "src.nt.electric-scooters-and-bikes",
@@ -37,7 +45,20 @@ export const ntFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.nt.traffic-regulations-1999"
+          id: "src.nt.traffic-regulations-1999",
+          quote: "includes a power-assisted pedal cycle within the meaning of vehicle standards"
+        },
+        {
+          id: "src.nt.traffic-regulations-1999",
+          quote: "The definition includes vehicles referred to as pedalecs."
+        },
+        {
+          id: "src.cth.adr-definitions",
+          quote: "means an electrically-powered pedal cycle with a maximum continuous rated power of 250W"
+        },
+        {
+          id: "src.cth.adr-definitions",
+          quote: "with a combined maximum power output not exceeding 200 watts"
         },
         {
           id: "src.nt.electric-scooters-and-bikes",
@@ -56,7 +77,8 @@ export const ntFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.nt.traffic-regulations-1999"
+          id: "src.nt.traffic-regulations-1999",
+          quote: "with an auxiliary motor capable of generating a power output over 200 watts"
         },
         {
           id: "src.nt.electric-scooters-and-bikes",
