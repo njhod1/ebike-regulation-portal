@@ -13,11 +13,27 @@ export const qldFacts = {
   sources: [
     {
       id: "src.qld.road-rules-reg-2009",
-      url: "https://www.legislation.qld.gov.au/view/whole/html/inforce/sl-2009-0194",
+      url: "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2009-0194",
       publisher: "Queensland Legislation",
       title: "Transport Operations (Road Use Management—Road Rules) Regulation 2009",
       tier: "primary",
-      accessed_on: null
+      accessed_on: "2026-12-20"
+    },
+    {
+      id: "src.qld.road-use-act-1995",
+      url: "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-1995-009",
+      publisher: "Queensland Legislation",
+      title: "Transport Operations (Road Use Management) Act 1995",
+      tier: "primary",
+      accessed_on: "2026-12-20"
+    },
+    {
+      id: "src.qld.police-powers-act-2000",
+      url: "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2000-005",
+      publisher: "Queensland Legislation",
+      title: "Police Powers and Responsibilities Act 2000",
+      tier: "primary",
+      accessed_on: "2026-12-20"
     },
     {
       id: "src.qld.ebike-rules",
@@ -37,7 +53,12 @@ export const qldFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.qld.road-rules-reg-2009"
+          id: "src.qld.road-use-act-1995",
+          quote: "complies with the EPAC standard in force when the vehicle was manufactured"
+        },
+        {
+          id: "src.qld.road-rules-reg-2009",
+          quote: "the standard prescribed is the standard titled 'EN 15194 Cycles – Electrically power assisted cycles"
         },
         {
           id: "src.qld.ebike-rules",
@@ -56,7 +77,8 @@ export const qldFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.qld.road-rules-reg-2009"
+          id: "src.qld.road-rules-reg-2009",
+          quote: "the standard prescribed is the standard titled 'EN 15194 Cycles – Electrically power assisted cycles"
         },
         {
           id: "src.qld.ebike-rules",
@@ -72,7 +94,8 @@ export const qldFacts = {
       effective_from: "2026-08-31",
       sources: [
         {
-          id: "src.qld.road-rules-reg-2009"
+          id: "src.qld.road-use-act-1995",
+          quote: "(a) is at least 16 years; and (b) holds either— (i) a valid Queensland driver licence"
         },
         {
           id: "src.qld.ebike-rules",
@@ -87,7 +110,8 @@ export const qldFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.qld.road-rules-reg-2009"
+          id: "src.qld.road-rules-reg-2009",
+          quote: "to which no path speed limit sign or speed limit path marking applies—12km/h"
         },
         {
           id: "src.qld.ebike-rules",
@@ -103,7 +127,12 @@ export const qldFacts = {
       effective_from: "2026-07-01",
       sources: [
         {
-          id: "src.qld.road-rules-reg-2009"
+          id: "src.qld.police-powers-act-2000",
+          quote: "Seizure of prohibited bike on road, on road-related area or in public place"
+        },
+        {
+          id: "src.qld.police-powers-act-2000",
+          quote: "including by— (a) destroying the vehicle"
         },
         {
           id: "src.qld.ebike-rules",
@@ -119,7 +148,8 @@ export const qldFacts = {
       effective_from: "2026-07-01",
       sources: [
         {
-          id: "src.qld.road-rules-reg-2009"
+          id: "src.qld.road-use-act-1995",
+          quote: "a parent of the child is taken to have also committed an offence against the provision"
         },
         {
           id: "src.qld.ebike-rules",
