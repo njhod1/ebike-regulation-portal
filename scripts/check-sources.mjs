@@ -6,7 +6,7 @@
 // Adapted from njhod1/data-driven-digital-business packages/engine/scripts/check-sources.ts.
 import { appendFileSync } from 'node:fs'
 import { FACT_KITS } from '../data/facts/index.js'
-import { auditFacts, classifyStatus, containsQuote, htmlToText } from '../lib/facts.js'
+import { auditFacts, classifyStatus, containsQuote, htmlToText, nearestQuote } from '../lib/facts.js'
 
 const today = new Date().toISOString().slice(0, 10)
 const TIMEOUT_MS = 20_000
@@ -43,7 +43,11 @@ for (const kit of Object.values(FACT_KITS)) {
           if (c.id !== s.id || !c.quote) continue
           const found = containsQuote(text, c.quote)
           notes.push(`${f.id}: ${found ? 'quote found' : `QUOTE MISSING "${c.quote}"`}`)
-          if (!found) level = 'fail'
+          if (!found) {
+            level = 'fail'
+            const near = nearestQuote(text, c.quote)
+            notes.push(near ? `  page now has: "${near}…"` : '  no part of the quote is on the page')
+          }
         }
       }
       if (rank[level] > rank[worst]) worst = level
