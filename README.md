@@ -6,7 +6,7 @@ Live site: https://e-bikelaws.au
 
 ## Stack
 
-- [Next.js 15](https://nextjs.org/) (App Router, static generation)
+- [Next.js 16](https://nextjs.org/) (App Router, static generation)
 - React 19
 - Tailwind CSS
 - Deployed on Netlify (`@netlify/plugin-nextjs`), auto-deploys on merge to `main`
