@@ -26,6 +26,7 @@ The five guide pages (`/is-my-ebike-legal`, `/ebike-age-limits`, `/illegal-ebike
 ## Standing checklist
 - Verify every "in force" legal threshold against the current version of the legislation, not news. (We once published NSW's 250W limit as in force from 1 Mar 2026; the Road Rules still allow 500W until 28 Feb 2029.)
 - Open leads: NSW minimum-age decision; SA e-scooter/PMD review findings; Victorian petition #758 and Energy Safe Victoria battery decision; WA Ride Safe legislation and City of Perth e-scooter hire; QLD assurance scheme (verifier list, any start-date statement); NT (no reform found to mid-Nov 2026); ACCC national e-bike standard (consultation closed 30 Nov 2026; recommendations due early 2027).
+- Dependencies: `npm audit` and `npm outdated` each run. Stay on the latest stable Next.js; apply security fixes the same day. Run `npm run build` and `npm run lint` after any bump.
 - Run roughly monthly. In between, check Search Console for the queries people use.
 
 ## Stop conditions
