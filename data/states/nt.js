@@ -1,8 +1,10 @@
+import { ntFacts } from '../facts/nt.js'
 import { REVIEW_YEAR } from '../../lib/site.js'
 export const nt = {
   name: 'Northern Territory',
   slug: 'nt',
   abbreviation: 'NT',
+  facts: ntFacts,
   summary: '250W limit. No minimum age. Adults allowed on footpaths.',
 
   seo: {
@@ -31,7 +33,7 @@ export const nt = {
     },
     enStandard: {
       mandatoryFromDate: null,
-      text: 'EN 15194 certification required for all e-bikes used on public roads in the Northern Territory.',
+      text: 'Two kinds of e-bike are legal: a pedelec (EPAC) with up to 250 W continuous power that meets EN 15194, or a power-assisted bicycle with up to 200 W. Since 24 Dec 2025, e-bikes imported as bicycles must meet EN 15194.',
     },
   },
 
@@ -95,7 +97,7 @@ export const nt = {
     {
       id: 'sticker',
       question: "Is the bike rated at 250W or less on the manufacturer's label?",
-      info: "Check the frame or near the motor. The bike must carry an EN 15194 certification mark to be legal for road use in the Northern Territory.",
+      info: "Check the frame or near the motor. A 250W e-bike must meet EN 15194 (look for the label). A power-assisted bicycle of up to 200W is also legal.",
     },
     {
       id: 'speed',
