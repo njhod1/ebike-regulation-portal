@@ -1,3 +1,4 @@
+import { REVIEW_YEAR } from '../../lib/site.js'
 export const nt = {
   name: 'Northern Territory',
   slug: 'nt',
@@ -5,7 +6,7 @@ export const nt = {
   summary: '250W limit. No minimum age. Adults allowed on footpaths.',
 
   seo: {
-    title: 'Is My E-Bike Legal in the NT? 2026 Rules & Limits',
+    title: 'Is My E-Bike Legal in the NT? ' + REVIEW_YEAR + ' Rules & Limits',
     description: 'Is your e-bike legal in the Northern Territory? 250W limit, no minimum age, footpath rules, illegal e-bike penalties and what parents risk.',
     canonicalPath: '/nt',
     ogImage: '/og-preview.png',

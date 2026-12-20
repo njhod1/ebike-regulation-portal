@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { ALL_STATES } from '@/data/index.js'
-import { SITE_URL } from '@/lib/site'
+import { SITE_URL, REVIEW_YEAR } from '@/lib/site'
 import { GUIDES } from '@/lib/guides'
 import SupportLink from '@/components/SupportLink'
 
@@ -43,12 +43,12 @@ const faqJsonLd = {
 }
 
 export const metadata = {
-  title: { absolute: 'Is My E-Bike Legal? Australian E-Bike Laws by State (2026)' },
-  description: 'Is your e-bike legal or illegal? 2026 rules for every Australian state: power limits, EN 15194, penalties, seizure powers and what parents risk.',
+  title: { absolute: 'Is My E-Bike Legal? Australian E-Bike Laws by State (' + REVIEW_YEAR + ')' },
+  description: 'Is your e-bike legal or illegal? ' + REVIEW_YEAR + ' rules for every Australian state: power limits, EN 15194, penalties, seizure powers and what parents risk.',
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'Is My E-Bike Legal? Australian E-Bike Laws by State (2026)',
-    description: 'Is your e-bike legal or illegal? 2026 rules for every Australian state: power limits, EN 15194, penalties and what parents risk.',
+    title: 'Is My E-Bike Legal? Australian E-Bike Laws by State (' + REVIEW_YEAR + ')',
+    description: 'Is your e-bike legal or illegal? ' + REVIEW_YEAR + ' rules for every Australian state: power limits, EN 15194, penalties and what parents risk.',
     url: '/',
   },
 }
@@ -68,7 +68,7 @@ export default function HomePage() {
             Is your <span className="text-amber-700">e-bike</span> legal?
           </h1>
           <p className="text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto px-2">
-            Australian e-bike (ebike) laws for 2026: what is legal, what is illegal, and what happens if a child rides one. Select your state or territory.
+            Australian e-bike (ebike) laws for {REVIEW_YEAR}: what is legal, what is illegal, and what happens if a child rides one. Select your state or territory.
           </p>
           <Link href="/is-my-ebike-legal#checker" className="inline-block mt-6 bg-amber-700 text-white font-black uppercase tracking-wide rounded-full px-8 py-3 hover:bg-amber-800">
             Check my e-bike in 30 seconds

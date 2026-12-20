@@ -1,3 +1,4 @@
+import { REVIEW_YEAR } from '../../lib/site.js'
 export const wa = {
   name: 'Western Australia',
   slug: 'wa',
@@ -5,7 +6,7 @@ export const wa = {
   summary: '250W limit. Minimum age 16. Parliamentary inquiry completed Dec 2025. WA leading national e-mobility standards push.',
 
   seo: {
-    title: 'Is My E-Bike Legal in Western Australia? 2026 Rules & Age 16',
+    title: 'Is My E-Bike Legal in Western Australia? ' + REVIEW_YEAR + ' Rules & Age 16',
     description: 'Is your e-bike legal in Western Australia? 250W limit, minimum age 16, eRideable road rules, illegal e-bike penalties and what parents risk.',
     canonicalPath: '/wa',
     ogImage: '/og-preview.png',

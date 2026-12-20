@@ -2,11 +2,11 @@ import Link from 'next/link'
 import GuideShell from '@/components/guides/GuideShell'
 import { ALL_STATES } from '@/data/index.js'
 import { parseKeyDate } from '@/lib/dates'
-import { LAST_REVIEWED } from '@/lib/site'
+import { LAST_REVIEWED, REVIEW_YEAR } from '@/lib/site'
 
 const PATH = '/ebike-law-changes'
-const TITLE = 'E-Bike Law Changes in Australia: 2026 Timeline'
-const DESCRIPTION = 'A dated timeline of e-bike law changes in every Australian state and territory in 2026, from power limits and age rules to seizure powers.'
+const TITLE = 'E-Bike Law Changes in Australia: ' + REVIEW_YEAR + ' Timeline'
+const DESCRIPTION = 'A dated timeline of e-bike law changes in every Australian state and territory in ' + REVIEW_YEAR + ', from power limits and age rules to seizure powers.'
 
 export const metadata = {
   title: { absolute: TITLE },
@@ -27,7 +27,7 @@ export default function Page() {
     <GuideShell
       path={PATH}
       title={TITLE}
-      name="E-bike law changes in Australia: 2026 timeline"
+      name={`E-bike law changes in Australia: ${REVIEW_YEAR} timeline`}
       description={DESCRIPTION}
       intro="Key dates by state, newest first. Dates after the review date below are upcoming changes. Open a state page for the full rules and the latest enforcement news."
     >

@@ -1,3 +1,4 @@
+import { REVIEW_YEAR } from '../../lib/site.js'
 export const tas = {
   name: 'Tasmania',
   slug: 'tas',
@@ -5,7 +6,7 @@ export const tas = {
   summary: '250W limit. No minimum age. Adults allowed on footpaths.',
 
   seo: {
-    title: 'Is My E-Bike Legal in Tasmania? 2026 Rules & Limits',
+    title: 'Is My E-Bike Legal in Tasmania? ' + REVIEW_YEAR + ' Rules & Limits',
     description: 'Is your e-bike legal in Tasmania? 250W limit, no minimum age, footpath rules, illegal e-bike penalties and what parents risk.',
     canonicalPath: '/tas',
     ogImage: '/og-preview.png',

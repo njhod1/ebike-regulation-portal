@@ -1,9 +1,10 @@
 import Link from 'next/link'
 import GuideShell from '@/components/guides/GuideShell'
 import { ALL_STATES } from '@/data/index.js'
+import { REVIEW_YEAR } from '@/lib/site'
 
 const PATH = '/illegal-ebike-penalties'
-const TITLE = 'Illegal E-Bike Penalties & Seizure in Australia (2026)'
+const TITLE = 'Illegal E-Bike Penalties & Seizure in Australia (' + REVIEW_YEAR + ')'
 const DESCRIPTION = 'What happens if an illegal e-bike is caught? Fines, unregistered and unlicensed offences, and police seizure powers in each Australian state.'
 
 export const metadata = {

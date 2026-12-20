@@ -1,3 +1,4 @@
+import { REVIEW_YEAR } from '../../lib/site.js'
 export const sa = {
   name: 'South Australia',
   slug: 'sa',
@@ -5,7 +6,7 @@ export const sa = {
   summary: '250W limit. No minimum age for e-bikes. E-scooters and PMDs legalised from 13 Jul 2025. PMD rules under review Jun 2026.',
 
   seo: {
-    title: 'Is My E-Bike Legal in South Australia? 2026 Rules & PMDs',
+    title: 'Is My E-Bike Legal in South Australia? ' + REVIEW_YEAR + ' Rules & PMDs',
     description: 'Is your e-bike legal in South Australia? 250W limit, no minimum age, e-scooter and PMD rules since July 2025, illegal e-bike penalties and what parents risk.',
     canonicalPath: '/sa',
     ogImage: '/og-preview.png',

@@ -49,7 +49,7 @@ export default function StatePage({ stateData }) {
               {name} <span className="text-amber-700">&</span> E-Bike Laws
             </h1>
             <p className="text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto px-2">
-              Official 2026 guide to e-bike regulations, compliance requirements and penalties in {name}.
+              Independent guide to e-bike regulations, compliance requirements and penalties in {name}.
             </p>
           </header>
 

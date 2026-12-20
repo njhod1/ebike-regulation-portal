@@ -1,9 +1,10 @@
 import Link from 'next/link'
 import GuideShell from '@/components/guides/GuideShell'
 import { ALL_STATES } from '@/data/index.js'
+import { REVIEW_YEAR } from '@/lib/site'
 
 const PATH = '/ebike-age-limits'
-const TITLE = 'E-Bike Age Limits in Australia by State (2026)'
+const TITLE = 'E-Bike Age Limits in Australia by State (' + REVIEW_YEAR + ')'
 const DESCRIPTION = 'Can my child ride an e-bike? Minimum ages and footpath rules for every Australian state and territory, and what parents risk if a child rides an illegal e-bike.'
 
 export const metadata = {
