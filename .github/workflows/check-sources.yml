@@ -1,0 +1,25 @@
+name: Check sources
+# Weekly: are cited pages still live, and do they still show the quotes our facts rely on?
+# A failed scheduled run emails the repo owner. Detection only; fixes go through a PR.
+# No npm install: the checker uses only Node built-ins, so a run takes well under a minute.
+on:
+  schedule:
+    - cron: '0 21 * * 0' # Sunday 21:00 UTC = Monday 8 AM Sydney (AEDT)
+  workflow_dispatch:
+  pull_request:
+    paths: ['data/facts/**', 'lib/facts.js', 'scripts/check-sources.mjs', 'scripts/validate-facts.mjs', '.github/workflows/check-sources.yml']
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  check-sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/validate-facts.mjs
+      - run: node scripts/check-sources.mjs
