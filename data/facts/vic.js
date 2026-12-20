@@ -13,11 +13,19 @@ export const vicFacts = {
   sources: [
     {
       id: "src.vic.road-rules-2017",
-      url: "https://www.legislation.vic.gov.au/in-force/statutory-rules/road-safety-road-rules-2017/",
+      url: "https://content.legislation.vic.gov.au/sites/default/files/2026-10/17-41sra027-authorised.pdf",
       publisher: "Victorian Legislation",
       title: "Road Safety Road Rules 2017 (Vic)",
       tier: "primary",
-      accessed_on: null
+      accessed_on: "2026-12-20"
+    },
+    {
+      id: "src.cth.adr-definitions",
+      url: "https://www.legislation.gov.au/F2005L03850/2025-12-06/2025-12-06/text/original/epub/OEBPS/document_1/document_1.html",
+      publisher: "Federal Register of Legislation",
+      title: "Vehicle Standard (Australian Design Rule – Definitions and Vehicle Categories) 2005 (Cth), compilation C16 (6 Dec 2025)",
+      tier: "primary",
+      accessed_on: "2026-12-20"
     },
     {
       id: "src.vic.police-ebike-safety",
@@ -45,7 +53,16 @@ export const vicFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.vic.road-rules-2017"
+          id: "src.vic.road-rules-2017",
+          quote: "includes a power-assisted pedal cycle within the meaning of vehicle standards"
+        },
+        {
+          id: "src.cth.adr-definitions",
+          quote: "means an electrically-powered pedal cycle with a maximum continuous rated power of 250W"
+        },
+        {
+          id: "src.cth.adr-definitions",
+          quote: "with a combined maximum power output not exceeding 200 watts"
         },
         {
           id: "src.vic.police-ebike-safety",
@@ -64,7 +81,8 @@ export const vicFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.vic.road-rules-2017"
+          id: "src.cth.adr-definitions",
+          quote: "the cycle reaches a speed of 25 km/h"
         },
         {
           id: "src.vic.police-ebike-safety",
@@ -94,7 +112,8 @@ export const vicFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.vic.road-rules-2017"
+          id: "src.vic.road-rules-2017",
+          quote: "The rider of a bicycle who is 13 years old or older must not ride on a footpath except"
         },
         {
           id: "src.vic.police-ebike-safety",
@@ -109,7 +128,8 @@ export const vicFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.vic.road-rules-2017"
+          id: "src.vic.road-rules-2017",
+          quote: "any vehicle with an auxiliary motor capable of generating a power output over 200 watts"
         },
         {
           id: "src.vic.police-ebike-safety",
