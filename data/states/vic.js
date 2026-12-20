@@ -1,8 +1,10 @@
+import { vicFacts } from '../facts/vic.js'
 import { REVIEW_YEAR } from '../../lib/site.js'
 export const vic = {
   name: 'Victoria',
   slug: 'vic',
   abbreviation: 'VIC',
+  facts: vicFacts,
   summary: '250W limit, adults not allowed on footpaths. Children under 13 only.',
 
   seo: {
@@ -39,7 +41,7 @@ export const vic = {
     },
     enStandard: {
       mandatoryFromDate: null,
-      text: 'EN 15194 certification required for all e-bikes used on public roads.',
+      text: 'Two kinds of e-bike are legal: a pedelec (EPAC) with up to 250 W continuous power that meets EN 15194, or a power-assisted bicycle with up to 200 W. Since 24 Dec 2025, e-bikes imported as bicycles must meet EN 15194.',
     },
   },
 
@@ -104,7 +106,7 @@ export const vic = {
     {
       id: 'sticker',
       question: "Is the bike rated at 250W or less on the manufacturer's label?",
-      info: "Check the frame or near the motor. The bike must carry an EN 15194 certification mark to be legal for road use in Victoria.",
+      info: "Check the frame or near the motor. A 250W e-bike must meet EN 15194 (look for the label). A power-assisted bicycle of up to 200W is also legal.",
     },
     {
       id: 'speed',
