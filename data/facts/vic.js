@@ -38,7 +38,7 @@ export const vicFacts = {
     },
     {
       id: "src.vic.transport-electric-bikes",
-      url: "https://transport.vic.gov.au/road-rules-and-safety/bicycles/electric-bikes",
+      url: "https://transport.vic.gov.au/road-and-active-transport/active-transport/bicycles/electric-bikes",
       publisher: "Department of Transport and Planning (Vic)",
       title: "Electric bikes",
       tier: "official",

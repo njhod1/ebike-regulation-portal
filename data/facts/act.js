@@ -13,11 +13,19 @@ export const actFacts = {
   sources: [
     {
       id: "src.act.road-rules-reg-2017",
-      url: "https://legislation.act.gov.au/sl/2017-43/",
+      url: "https://legislation.act.gov.au/View/sl/2017-43/current/html/2017-43.html",
       publisher: "ACT Legislation Register",
-      title: "Road Transport (Road Rules) Regulation 2017",
+      title: "Road Transport (Road Rules) Regulation 2017, republication R17 (effective 3 Nov 2025)",
       tier: "primary",
-      accessed_on: null
+      accessed_on: "2026-12-20" // opened in a real browser; the register's firewall blocks automated fetches
+    },
+    {
+      id: "src.cth.adr-definitions",
+      url: "https://www.legislation.gov.au/F2005L03850/2025-12-06/2025-12-06/text/original/epub/OEBPS/document_1/document_1.html",
+      publisher: "Federal Register of Legislation",
+      title: "Vehicle Standard (Australian Design Rule – Definitions and Vehicle Categories) 2005 (Cth), compilation C16 (6 Dec 2025)",
+      tier: "primary",
+      accessed_on: "2026-12-20"
     },
     {
       id: "src.act.cycling-in-canberra",
@@ -37,7 +45,12 @@ export const actFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.act.road-rules-reg-2017"
+          id: "src.cth.adr-definitions",
+          quote: "means an electrically-powered pedal cycle with a maximum continuous rated power of 250W"
+        },
+        {
+          id: "src.cth.adr-definitions",
+          quote: "with a combined maximum power output not exceeding 200 watts"
         },
         {
           id: "src.act.cycling-in-canberra",
@@ -56,7 +69,12 @@ export const actFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.act.road-rules-reg-2017"
+          id: "src.cth.adr-definitions",
+          quote: "the cycle reaches a speed of 25 km/h"
+        },
+        {
+          id: "src.cth.adr-definitions",
+          quote: "the cyclist is not pedalling and the travel speed exceeds 6km/h"
         },
         {
           id: "src.act.cycling-in-canberra",
@@ -75,7 +93,12 @@ export const actFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.act.road-rules-reg-2017"
+          id: "src.act.road-rules-reg-2017",
+          quote: "The rider of a bicycle riding on a footpath or shared path must"
+        },
+        {
+          id: "src.act.road-rules-reg-2017",
+          quote: "give way to any pedestrian on the footpath or shared path"
         },
         {
           id: "src.act.cycling-in-canberra",
