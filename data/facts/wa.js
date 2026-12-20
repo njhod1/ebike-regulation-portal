@@ -14,11 +14,19 @@ export const waFacts = {
   sources: [
     {
       id: "src.wa.road-traffic-code-2000",
-      url: "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s257_currencies.html",
+      url: "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49388.htm",
       publisher: "WA Legislation",
-      title: "Road Traffic Code 2000 (WA)",
+      title: "Road Traffic Code 2000 (WA), version 05-aa0-00",
       tier: "primary",
-      accessed_on: null
+      accessed_on: "2026-12-20"
+    },
+    {
+      id: "src.wa.road-traffic-admin-regs-2014",
+      url: "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49740.htm",
+      publisher: "WA Legislation",
+      title: "Road Traffic (Administration) Regulations 2014 (WA), version 00-ay0-00",
+      tier: "primary",
+      accessed_on: "2026-12-20"
     },
     {
       id: "src.wa.rsc-ebike-rules",
@@ -37,7 +45,16 @@ export const waFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.wa.road-traffic-code-2000"
+          id: "src.wa.road-traffic-admin-regs-2014",
+          quote: "for a pedalec — 250 W"
+        },
+        {
+          id: "src.wa.road-traffic-admin-regs-2014",
+          quote: "for any other kind of power assisted pedal cycle — 200 W"
+        },
+        {
+          id: "src.wa.road-traffic-admin-regs-2014",
+          quote: "pedalec means a vehicle that meets the standard of the European Committee for Standardization entitled EN 15194"
         },
         {
           id: "src.wa.rsc-ebike-rules",
@@ -60,7 +77,8 @@ export const waFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.wa.road-traffic-code-2000"
+          id: "src.wa.road-traffic-admin-regs-2014",
+          quote: "pedalec means a vehicle that meets the standard of the European Committee for Standardization entitled EN 15194"
         },
         {
           id: "src.wa.rsc-ebike-rules",
@@ -75,7 +93,8 @@ export const waFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.wa.road-traffic-code-2000"
+          id: "src.wa.road-traffic-code-2000",
+          quote: "A person who is under 16 years of age must not ride a power assisted pedal cycle with the power assistance engaged."
         },
         {
           id: "src.wa.rsc-ebike-rules",
