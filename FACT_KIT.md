@@ -27,7 +27,9 @@ Facts live in `data/facts/<state>.js`, one file per state. A state's data file i
 
 `.github/workflows/check-sources.yml` runs every Monday 8 AM Sydney (and on PRs that touch facts). It fetches
 each source and confirms the link works and every quote is still on the page. A dead link or a missing quote
-fails the run, which emails the owner. Blocked pages, server errors and PDFs (whose text is not extracted) only warn. Detection only: a person
+fails the run, which emails the owner. Sites known to block automated checks (listed in `data/facts/bot-blocked.js`)
+and PDFs (whose text is not extracted) are listed under "Needs a manual look" and never fail the run; they are
+rechecked by hand (UPDATE_RUN.md, "Manual source check"). A block or server error on any other site warns. Detection only: a person
 decides what changed and fixes it in a PR. Run it by hand with `npm run check:sources`.
 
 ## Pages
