@@ -18,7 +18,15 @@ export const tasFacts = {
       publisher: "Tasmanian Legislation",
       title: "Road Rules 2019 (Tas)",
       tier: "primary",
-      accessed_on: null
+      accessed_on: "2026-12-20"
+    },
+    {
+      id: "src.cth.adr-definitions",
+      url: "https://www.legislation.gov.au/F2005L03850/2025-12-06/2025-12-06/text/original/epub/OEBPS/document_1/document_1.html",
+      publisher: "Federal Register of Legislation",
+      title: "Vehicle Standard (Australian Design Rule – Definitions and Vehicle Categories) 2005 (Cth), compilation C16 (6 Dec 2025)",
+      tier: "primary",
+      accessed_on: "2026-12-20"
     },
     {
       id: "src.tas.power-assisted-bicycles",
@@ -38,7 +46,16 @@ export const tasFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.tas.road-rules-2019"
+          id: "src.tas.road-rules-2019",
+          quote: "includes an electrically power-assisted cycle within the meaning of vehicle standards"
+        },
+        {
+          id: "src.tas.road-rules-2019",
+          quote: "with a power output (or combined power output) of not more than 200 watts"
+        },
+        {
+          id: "src.cth.adr-definitions",
+          quote: "means an electrically-powered pedal cycle with a maximum continuous rated power of 250W"
         },
         {
           id: "src.tas.power-assisted-bicycles",
@@ -57,7 +74,12 @@ export const tasFacts = {
       legal_status: "enacted",
       sources: [
         {
-          id: "src.tas.road-rules-2019"
+          id: "src.cth.adr-definitions",
+          quote: "the cycle reaches a speed of 25 km/h"
+        },
+        {
+          id: "src.cth.adr-definitions",
+          quote: "the cyclist is not pedalling and the travel speed exceeds 6km/h"
         },
         {
           id: "src.tas.power-assisted-bicycles",
