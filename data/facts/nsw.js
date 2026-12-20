@@ -11,19 +11,19 @@ export const nswFacts = {
   sources: [
     {
       id: 'src.nsw.road-rules-2014',
-      url: 'https://legislation.nsw.gov.au/view/html/inforce/current/sl-2014-0758',
+      url: 'https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2014-0758',
       publisher: 'NSW Legislation',
-      title: 'Road Rules 2014 (NSW)',
+      title: 'Road Rules 2014 (NSW), version in force from 16 Dec 2026',
       tier: 'primary',
-      accessed_on: null, // not opened yet: the cloud session cannot reach legislation.nsw.gov.au
+      accessed_on: '2026-12-20', // opened in a real browser; the register blocks automated fetches (Cloudflare)
     },
     {
       id: 'src.nsw.road-transport-act-2013',
-      url: 'https://legislation.nsw.gov.au/view/html/inforce/current/act-2013-018',
+      url: 'https://legislation.nsw.gov.au/view/whole/html/inforce/current/act-2013-018',
       publisher: 'NSW Legislation',
       title: 'Road Transport Act 2013 (NSW)',
       tier: 'primary',
-      accessed_on: null, // not opened yet, as above
+      accessed_on: '2026-12-20', // opened in a real browser, as above
     },
     {
       id: 'src.nsw.ebike-faqs',
@@ -53,7 +53,8 @@ export const nswFacts = {
       legal_status: 'enacted',
       effective_to: '2029-03-01',
       sources: [
-        { id: 'src.nsw.road-rules-2014' },
+        { id: 'src.nsw.road-rules-2014', quote: 'the vehicle has a maximum continuous rated power of 500 watts' },
+        { id: 'src.nsw.road-rules-2014', quote: 'are repealed on 28 February 2029 at the end of the day' },
         { id: 'src.nsw.ebike-faqs', quote: 'E-bikes powered up to 500W are currently legal to ride on NSW roads.' },
       ],
     },
@@ -64,7 +65,8 @@ export const nswFacts = {
       legal_status: 'enacted',
       effective_from: '2029-03-01',
       sources: [
-        { id: 'src.nsw.road-rules-2014' },
+        { id: 'src.nsw.road-rules-2014', quote: 'electrically power-assisted cycle or EPAC means a vehicle that complies with the requirements of EN 15194' },
+        { id: 'src.nsw.road-rules-2014', quote: 'are repealed on 28 February 2029 at the end of the day' },
         { id: 'src.nsw.ebike-faqs', quote: 'To be used on NSW roads e-bikes must comply with EN 15194 standard from 1 March 2029.' },
       ],
     },
@@ -82,9 +84,12 @@ export const nswFacts = {
       label: 'Police can seize and crush illegal e-bikes',
       value: 'In force from 21 Aug 2026',
       legal_status: 'enacted',
-      effective_from: '2026-08-21', // commencement date still to be confirmed against the Act
+      // s 79A was inserted by the Road Transport Amendment (Non-registrable Motor Vehicles) Act 2026: it is absent
+      // from the point-in-time version for 20 Aug 2026 and present from 21 Aug 2026.
+      effective_from: '2026-08-21',
       sources: [
-        { id: 'src.nsw.road-transport-act-2013' },
+        { id: 'src.nsw.road-transport-act-2013', quote: 'Power to seize non-registrable motor vehicles' },
+        { id: 'src.nsw.road-transport-act-2013', quote: 'A police officer or another authorised officer may seize a motor vehicle if the officer has a reasonable suspicion that' },
         { id: 'src.nsw.release-2026-05-28', quote: 'If the bike is illegal, it can be seized and crushed.' },
       ],
     },
@@ -94,19 +99,19 @@ export const nswFacts = {
       value: 'Not allowed (under 16s and some exempt riders may)',
       legal_status: 'enacted',
       sources: [
-        { id: 'src.nsw.road-rules-2014' },
+        { id: 'src.nsw.road-rules-2014', quote: 'The rider of a bicycle who is 16 years old or older must not ride on a footpath unless' },
         { id: 'src.nsw.ebike-faqs', quote: 'adult riders are not allowed to ride on the footpath' },
       ],
     },
     {
       id: 'nsw.footpath_fine',
       label: 'Fine for an adult riding on the footpath',
-      // The offence is in the Road Rules; the fine amount is likely set in the Road Transport (General)
-      // Regulation 2021. Confirm and cite it at the legislation pass. Same for the helmet fine.
+      // The offence is rule 250 of the Road Rules (quoted). The on-the-spot amount is set in the Road Transport
+      // (General) Regulation 2021, not yet opened; the amount here comes from the FAQ. Same for the helmet fine.
       value: '$140',
       legal_status: 'enacted',
       sources: [
-        { id: 'src.nsw.road-rules-2014' },
+        { id: 'src.nsw.road-rules-2014', quote: 'The rider of a bicycle who is 16 years old or older must not ride on a footpath unless' },
         { id: 'src.nsw.ebike-faqs', quote: 'Riding on footpaths (adults): $140.' },
       ],
     },
@@ -116,7 +121,7 @@ export const nswFacts = {
       value: 'From $423',
       legal_status: 'enacted',
       sources: [
-        { id: 'src.nsw.road-rules-2014' },
+        { id: 'src.nsw.road-rules-2014', quote: 'The rider of a bicycle must wear an approved bicycle helmet securely fitted and fastened' },
         { id: 'src.nsw.ebike-faqs', quote: 'No helmet: from $423' },
       ],
     },
