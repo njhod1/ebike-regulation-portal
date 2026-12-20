@@ -101,8 +101,8 @@ export const nsw = {
     { label: 'Unregistered Vehicle', cost: '$686–$2,200', desc: 'Illegal e-bikes classified as motor vehicles' },
     { label: 'Uninsured Vehicle', cost: '$686–$5,500', desc: 'Mandatory CTP insurance required' },
     { label: 'Unlicensed Rider', cost: 'Court', desc: 'Criminal record implications' },
-    { label: 'Footpath Speeding', cost: 'Up to $2,200', desc: 'Exceeding 10 km/h on footpaths' },
-    { label: 'No Helmet', cost: '$410', desc: 'Approved helmet mandatory. Flat on-the-spot fine' },
+    { label: 'Adult on Footpath', cost: '$140', desc: 'Adults may not ride on footpaths' },
+    { label: 'No Helmet', cost: 'From $423', desc: 'Approved helmet mandatory' },
   ],
 
   minimumAge: {
@@ -111,9 +111,9 @@ export const nsw = {
   },
 
   footpathRule: {
-    adultsAllowed: true,
-    speedLimit: '10 km/h',
-    notes: 'Adults may ride on footpaths but must not exceed 10 km/h.',
+    adultsAllowed: false,
+    speedLimit: null,
+    notes: 'Adults may not ride on footpaths (fine $140). Riders under 16, and some exempt riders, may.',
   },
 
   parentalLiability: {
