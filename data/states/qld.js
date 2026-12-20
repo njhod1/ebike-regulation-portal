@@ -1,8 +1,10 @@
+import { qldFacts } from '../facts/qld.js'
 import { REVIEW_YEAR } from '../../lib/site.js'
 export const qld = {
   name: 'Queensland',
   slug: 'qld',
   abbreviation: 'QLD',
+  facts: qldFacts,
   summary: '250W limit. Staged laws from 1 Jul 2026: seizure powers, 12 km/h footpath limit, drink riding rules. From 31 Aug 2026: ages 12–15 may ride under parental supervision; age 16+ requires a learner\'s licence. AMA Queensland called the legislation a "shocking disregard for safety."',
 
   seo: {
