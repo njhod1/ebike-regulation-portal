@@ -1,0 +1,87 @@
+// Western Australia facts with dated sources (fact kit, see FACT_KIT.md).
+// Every fact cites at least one source with a short verbatim quote copied from the page when it was read.
+// The weekly source check confirms each quote is still on its page. legal_status: reported | proposed |
+// announced | enacted | withdrawn ("in force" and "starts later" come from the dates).
+// Legislation sources have accessed_on: null until someone opens them (registers block automated fetches).
+// The Road Safety Commission source is a PDF: the weekly check confirms the link but cannot read its quotes.
+
+export const waFacts = {
+  jurisdiction: "wa",
+  review: {
+    reviewed_on: "2026-12-20",
+    review_by: "2027-03-20"
+  },
+  sources: [
+    {
+      id: "src.wa.road-traffic-code-2000",
+      url: "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s257_currencies.html",
+      publisher: "WA Legislation",
+      title: "Road Traffic Code 2000 (WA)",
+      tier: "primary",
+      accessed_on: null
+    },
+    {
+      id: "src.wa.rsc-ebike-rules",
+      url: "https://www.wa.gov.au/system/files/2025-12/road_safety_commission_ebike_rules.pdf",
+      publisher: "Road Safety Commission (WA)",
+      title: "eBike rules (PDF)",
+      tier: "official",
+      accessed_on: "2026-12-20"
+    }
+  ],
+  facts: [
+    {
+      id: "wa.power_limit",
+      label: "Maximum motor power",
+      value: "250 W for a pedalec meeting EN 15194, or 200 W for a power-assisted pedal cycle",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.wa.road-traffic-code-2000"
+        },
+        {
+          id: "src.wa.rsc-ebike-rules",
+          quote: "Electric motor up to 250 watts"
+        },
+        {
+          id: "src.wa.rsc-ebike-rules",
+          quote: "Pedalecs (EN 15194 standard)"
+        },
+        {
+          id: "src.wa.rsc-ebike-rules",
+          quote: "Electric or petrol motor up to 200 watts total"
+        }
+      ]
+    },
+    {
+      id: "wa.speed_cutoff",
+      label: "Motor cuts out at",
+      value: "25 km/h",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.wa.road-traffic-code-2000"
+        },
+        {
+          id: "src.wa.rsc-ebike-rules",
+          quote: "Motor cuts out at 25km/h"
+        }
+      ]
+    },
+    {
+      id: "wa.min_age",
+      label: "Minimum age",
+      value: "16",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.wa.road-traffic-code-2000"
+        },
+        {
+          id: "src.wa.rsc-ebike-rules",
+          quote: "except you must be 16 or older to use an eBike."
+        }
+      ]
+    }
+  ]
+}
