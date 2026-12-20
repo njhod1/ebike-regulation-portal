@@ -11,7 +11,6 @@ import StatutoryFooter from '@/components/page-sections/StatutoryFooter'
 import FlyerTab from '@/components/page-sections/FlyerTab'
 import EnforcementNotices from '@/components/page-sections/EnforcementNotices'
 import FactSources from '@/components/page-sections/FactSources'
-import { FACT_KITS } from '@/data/facts/index.js'
 
 export default function StatePage({ stateData }) {
   const {
@@ -85,7 +84,7 @@ export default function StatePage({ stateData }) {
             </div>
           </div>
 
-          <FactSources kit={FACT_KITS[stateData.slug]} stateName={name} />
+          <FactSources kit={stateData.facts} stateName={name} />
 
           {flyer?.available && (
             <FlyerTab flyer={flyer} stateName={name} />

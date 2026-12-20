@@ -1,7 +1,9 @@
+import { nswFacts } from '../facts/nsw.js'
 export const nsw = {
   name: 'New South Wales',
   slug: 'nsw',
   abbreviation: 'NSW',
+  facts: nswFacts,
   summary: '250W + EN 15194 is the NSW standard. Illegal e-bikes can be seized and crushed (from 21 Aug 2026).',
 
   seo: {
