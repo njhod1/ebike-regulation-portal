@@ -21,6 +21,8 @@ async function fetchText(url) {
       signal: AbortSignal.timeout(TIMEOUT_MS),
       headers: { 'user-agent': 'Mozilla/5.0 (compatible; source-link-check)', accept: 'text/html,application/xhtml+xml' },
     })
+    const pdf = /pdf/i.test(res.headers.get('content-type') ?? '') || /\.pdf$/i.test(url)
+    if (pdf) return { status: res.status, text: '', pdf: true }
     return { status: res.status, text: res.ok ? htmlToText(await res.text()) : '' }
   } catch (e) {
     return { status: e.name === 'TimeoutError' ? 'timeout' : 'network', text: '' }
@@ -35,10 +37,14 @@ for (const kit of Object.values(FACT_KITS)) {
   const results = []
   await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
     for (let s = queue.shift(); s; s = queue.shift()) {
-      const { status, text } = await fetchText(s.url)
+      const { status, text, pdf } = await fetchText(s.url)
       let level = classifyStatus(status)
       const notes = [`HTTP ${status}`]
-      if (level === 'ok') {
+      if (level === 'ok' && pdf) {
+        // No PDF text extraction without a dependency: the link is checked, the quotes need a manual look.
+        level = 'warn'
+        notes.push('PDF: link works, quotes not checked automatically')
+      } else if (level === 'ok') {
         for (const f of kit.facts) for (const c of f.sources) {
           if (c.id !== s.id || !c.quote) continue
           const found = containsQuote(text, c.quote)

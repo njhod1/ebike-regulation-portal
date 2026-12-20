@@ -5,7 +5,7 @@ site's plain JavaScript with no new dependencies.
 
 ## What each fact carries
 
-Facts live in `data/facts/<state>.js`, one file per state, listed in `data/facts/index.js`.
+Facts live in `data/facts/<state>.js`, one file per state. A state's data file imports its facts as the `facts` field; `data/facts/index.js` collects them for the scripts.
 
 - `label` and `value`: what the page says, in plain words.
 - `legal_status`: `reported`, `proposed`, `announced`, `enacted` or `withdrawn`. "In force" (effective),
@@ -27,7 +27,7 @@ Facts live in `data/facts/<state>.js`, one file per state, listed in `data/facts
 
 `.github/workflows/check-sources.yml` runs every Monday 8 AM Sydney (and on PRs that touch facts). It fetches
 each source and confirms the link works and every quote is still on the page. A dead link or a missing quote
-fails the run, which emails the owner. Blocked pages and server errors only warn. Detection only: a person
+fails the run, which emails the owner. Blocked pages, server errors and PDFs (whose text is not extracted) only warn. Detection only: a person
 decides what changed and fixes it in a PR. Run it by hand with `npm run check:sources`.
 
 ## Pages
