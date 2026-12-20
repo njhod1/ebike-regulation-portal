@@ -20,6 +20,13 @@ The real hazard behind the site is bikes sold as 250W that can be unlocked or mo
 5. Bump `LAST_REVIEWED` in `lib/site.js` to the run date. It drives the "last reviewed" line, the structured-data `dateModified` and the sitemap `lastModified`.
 6. New branch, PR to main (see CLAUDE.md for the git rules). Put what you opened per item in the PR description. Don't merge unless the owner says so.
 
+## Sourced facts (fact kit)
+Every state's key laws live in `data/facts/<state>.js` with a quote, a read date and a legal status (see `FACT_KIT.md`). In each run:
+1. Read the latest "Check sources" run on GitHub Actions (weekly, Monday 8 AM Sydney). For each missing quote or dead link, open the page, find what changed, and update the fact, the quote and `accessed_on`. If the law itself changed, also update `data/states/<state>.js` so the page text matches.
+2. **Legislation pass (until done, then every few months).** Enacted facts cite the Act or Road Rules with `accessed_on: null` and no quote, because cloud sessions can't read the registers. In the real browser, open each state's current legislation (the URL in its facts file; use the "current version" or whole-text view), find the rule behind each enacted fact, and add a short verbatim quote (under about 120 characters) and today's date as `accessed_on`. Fix the URL if it isn't the current version. If the Act disagrees with the government page, the Act wins: correct the fact and the page text, and say so in the PR.
+3. When you add or change a law on the site, add or update its fact in the same PR. `npm run build` refuses a fact with no quoted source.
+4. The PR's own "Check sources" run is the independent check that every quote is on its page. Fix any miss before asking to merge.
+
 ## Guide pages
 The five guide pages (`/is-my-ebike-legal`, `/ebike-age-limits`, `/illegal-ebike-penalties`, `/report-illegal-ebike`, `/ebike-law-changes`) are generated from `data/states/*.js` (stats, minimumAge, footpathRule, penalties, seizure, reporting, keyDates), so updating the state data updates them. The only fixed prose is on `/is-my-ebike-legal` (the four checks) and `/ebike-age-limits` (the parent-risk box); re-check those if the national rules change. The checker (`components/guides/LegalityChecker.jsx`, on `/is-my-ebike-legal`) hard-codes the national criteria (25 km/h, 6 km/h throttle, modified bikes) and reads each state's power limit from the `Max Power` stat; re-check it if those change. The printable poster (`Poster Source.html` to `public/ebike_poster.pdf` and its preview PNG) and the messages on `/share` repeat the national rules too; if the national rules change, update both. They deliberately carry no dates.
 
@@ -27,6 +34,7 @@ The five guide pages (`/is-my-ebike-legal`, `/ebike-age-limits`, `/illegal-ebike
 - Verify every "in force" legal threshold against the current version of the legislation, not news. (We once published NSW's 250W limit as in force from 1 Mar 2026; the Road Rules still allow 500W until 28 Feb 2029.)
 - Open leads: NSW minimum-age decision; SA e-scooter/PMD review findings; Victorian petition #758 and Energy Safe Victoria battery decision; WA Ride Safe legislation and City of Perth e-scooter hire; QLD assurance scheme (verifier list, any start-date statement); NT (no reform found to mid-Nov 2026); ACCC national e-bike standard (consultation closed 30 Nov 2026; recommendations due early 2027).
 - Dependencies: `npm audit` and `npm outdated` each run. Stay on the latest stable Next.js; apply security fixes the same day. Run `npm run build` and `npm run lint` after any bump.
+- Sourced facts: the build prints freshness warnings (old reads, unopened legislation, review dates passed). Clear what you can.
 - Run roughly monthly. In between, check Search Console for the queries people use.
 
 ## Stop conditions
