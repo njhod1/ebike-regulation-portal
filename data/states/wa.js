@@ -1,8 +1,10 @@
+import { waFacts } from '../facts/wa.js'
 import { REVIEW_YEAR } from '../../lib/site.js'
 export const wa = {
   name: 'Western Australia',
   slug: 'wa',
   abbreviation: 'WA',
+  facts: waFacts,
   summary: '250W limit. Minimum age 16. Parliamentary inquiry completed Dec 2025. WA leading national e-mobility standards push.',
 
   seo: {
@@ -49,7 +51,7 @@ export const wa = {
     },
     enStandard: {
       mandatoryFromDate: null,
-      text: 'EN 15194 certification required for all e-bikes used on public roads in Western Australia.',
+      text: 'Two kinds of e-bike are legal: a pedelec (EPAC) with up to 250 W continuous power that meets EN 15194, or a power-assisted bicycle with up to 200 W. Since 24 Dec 2025, e-bikes imported as bicycles must meet EN 15194.',
     },
   },
 
@@ -115,7 +117,7 @@ export const wa = {
     {
       id: 'sticker',
       question: "Is the bike rated at 250W or less on the manufacturer's label?",
-      info: "Check the frame or near the motor. The bike must carry an EN 15194 certification mark to be legal for road use in Western Australia.",
+      info: "Check the frame or near the motor. A 250W e-bike must meet EN 15194 (look for the label). A power-assisted bicycle of up to 200W is also legal.",
     },
     {
       id: 'speed',
