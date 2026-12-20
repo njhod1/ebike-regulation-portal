@@ -26,6 +26,14 @@ export const nswFacts = {
       accessed_on: '2026-12-20', // opened in a real browser, as above
     },
     {
+      id: 'src.nsw.road-transport-general-reg-2021',
+      url: 'https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2021-0487',
+      publisher: 'NSW Legislation',
+      title: 'Road Transport (General) Regulation 2021 (NSW): penalty levels (s 134) and penalty notice offences (Sch 5)',
+      tier: 'primary',
+      accessed_on: '2026-12-20', // opened in a real browser, as above
+    },
+    {
       id: 'src.nsw.ebike-faqs',
       url: 'https://www.nsw.gov.au/driving-boating-and-transport/bikes-e-bikes-e-scooters/bicycles-electric-bikes/e-bike-faqs',
       publisher: 'NSW Government',
@@ -106,23 +114,26 @@ export const nswFacts = {
     {
       id: 'nsw.footpath_fine',
       label: 'Fine for an adult riding on the footpath',
-      // The offence is rule 250 of the Road Rules (quoted). The on-the-spot amount is set in the Road Transport
-      // (General) Regulation 2021, not yet opened; the amount here comes from the FAQ. Same for the helmet fine.
-      value: '$140',
+      // The offence is rule 250 of the Road Rules. Sch 5 of the General Regulation puts rule 250 at penalty Level 2,
+      // and s 134 sets Level 2 at $144. The NSW FAQ still says $140 (an older amount), so the FAQ is not cited here.
+      value: '$144',
       legal_status: 'enacted',
       sources: [
         { id: 'src.nsw.road-rules-2014', quote: 'The rider of a bicycle who is 16 years old or older must not ride on a footpath unless' },
-        { id: 'src.nsw.ebike-faqs', quote: 'Riding on footpaths (adults): $140.' },
+        { id: 'src.nsw.road-transport-general-reg-2021', quote: '247B, 248, 249, 250, 251, 252, 253' },
+        { id: 'src.nsw.road-transport-general-reg-2021', quote: 'Level 2 means a penalty of $144' },
       ],
     },
     {
       id: 'nsw.helmet_fine',
       label: 'Fine for no helmet',
-      value: 'From $423',
+      // Rule 256 is at penalty Level 5 in Sch 5; s 134 sets Level 5 at $434. The NSW FAQ still says from $423.
+      value: '$434',
       legal_status: 'enacted',
       sources: [
         { id: 'src.nsw.road-rules-2014', quote: 'The rider of a bicycle must wear an approved bicycle helmet securely fitted and fastened' },
-        { id: 'src.nsw.ebike-faqs', quote: 'No helmet: from $423' },
+        { id: 'src.nsw.road-transport-general-reg-2021', quote: 'Rules 254, 256 and 262–9' },
+        { id: 'src.nsw.road-transport-general-reg-2021', quote: 'Level 5 means a penalty of $434' },
       ],
     },
   ],
