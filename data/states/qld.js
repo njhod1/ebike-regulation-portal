@@ -27,6 +27,18 @@ export const qld = {
     { label: 'Footpaths', value: '12 km/h' },
   ],
 
+  modifiedWarning: {
+    text: [
+      "Queensland e-bikes must meet EN 15194, which does not allow tampering after the bike is made. Fitting an after-market conversion kit makes it illegal to ride in public.",
+      "A motor over 250 W is not allowed on any public road or path, even if software locks it to a lower power. Police can seize and destroy illegal bikes, and parents can be fined for letting a child ride one.",
+      "People with a disability or medical condition may be eligible to use a modified e-bike for mobility support, through the state assurance scheme.",
+    ],
+    source: {
+      label: "Queensland Government, E-bike rules",
+      url: "https://www.qld.gov.au/transport/safety/rules/wheeled-devices/electric-bicycle-rules",
+    },
+  },
+
   keyDates: [
     {
       date: '2 Jun 2026',

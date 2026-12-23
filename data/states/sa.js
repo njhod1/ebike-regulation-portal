@@ -27,6 +27,17 @@ export const sa = {
     { label: 'Footpaths', value: 'All ages' },
   ],
 
+  modifiedWarning: {
+    text: [
+      "In South Australia the motor limit is 250 W continuous for a pedelec, and the motor must cut out at 25 km/h. An e-bike modified past those limits no longer meets the rules.",
+      "The SA Government says electric bikes with a higher power output, or that can be used without pedalling, are illegal and cannot be ridden on South Australian roads.",
+    ],
+    source: {
+      label: "Government of South Australia, Riding a power-assisted bicycle",
+      url: "https://www.sa.gov.au/topics/driving-and-transport/other-forms-of-transport/cycling/riding-a-power-assisted-bicycle",
+    },
+  },
+
   keyDates: [
     {
       date: '13 Jul 2025',

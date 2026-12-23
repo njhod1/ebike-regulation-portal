@@ -36,6 +36,15 @@ export const tasFacts = {
       tier: "official",
       published_on: "2026-07-20",
       accessed_on: "2026-12-20"
+    },
+    {
+      id: "src.tas.rsac-ebikes",
+      url: "https://rsac.tas.gov.au/e-bikes/",
+      publisher: "Road Safety Advisory Council (Tas)",
+      title: "E-bikes in Tasmania",
+      tier: "official",
+      published_on: "2026-12-08",
+      accessed_on: "2026-12-23"
     }
   ],
   facts: [
@@ -84,6 +93,30 @@ export const tasFacts = {
         {
           id: "src.tas.power-assisted-bicycles",
           quote: "is cut off when a speed of 25 km/h is reached, or the cyclist is not pedaling and the travel speed exceeds 6 km/h."
+        }
+      ]
+    },
+    {
+      id: "tas.modified_illegal",
+      label: "Modified e-bikes",
+      value: "Not legal once the bike goes past the legal e-bike limits",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.cth.adr-definitions",
+          quote: "means an electrically-powered pedal cycle with a maximum continuous rated power of 250W"
+        },
+        {
+          id: "src.tas.rsac-ebikes",
+          quote: "Has been modified to bypass speed or power limits"
+        },
+        {
+          id: "src.tas.rsac-ebikes",
+          quote: "An e-bike that exceeds legal power or speed limits may be treated as an unregistered and uninsured motor vehicle."
+        },
+        {
+          id: "src.tas.power-assisted-bicycles",
+          quote: "E-bikes that do not meet these requirements must not be used on public roads."
         }
       ]
     }

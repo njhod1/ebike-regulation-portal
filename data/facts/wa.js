@@ -101,6 +101,22 @@ export const waFacts = {
           quote: "except you must be 16 or older to use an eBike."
         }
       ]
+    },
+    {
+      id: "wa.modified_illegal",
+      label: "Modified e-bikes",
+      value: "Not legal once the bike goes past the legal e-bike limits",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.wa.road-traffic-admin-regs-2014",
+          quote: "for a pedalec — 250 W"
+        },
+        {
+          id: "src.wa.rsc-ebike-rules",
+          quote: "If your eBike doesn’t meet WA rules, it is illegal to use on public roads or paths."
+        }
+      ]
     }
   ]
 }

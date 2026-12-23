@@ -27,14 +27,12 @@ export const nsw = {
   ],
 
   modifiedWarning: {
-    title: 'Modified e-bikes are not legal',
     text: [
       'An e-bike that has been unlocked, derestricted or fitted with a kit that takes it past the legal limits is illegal on NSW roads and public paths. That means a motor over 500 W, or motor help that continues above 25 km/h.',
       'A motor that can make more than 500 W is still illegal even if software holds it at 500 W or less.',
       'Riding one can bring penalties for an unregistered, uninsured motor vehicle, and police can seize the bike and have it crushed.',
     ],
     buying: {
-      title: 'Parents: check before you buy',
       checks: [
         'Look for the EN 15194 mark, and ask the retailer to confirm the bike meets that standard.',
         'Look up the bike and its battery on the NSW Fair Trading public register of certified and approved models. Stickers can be faked.',

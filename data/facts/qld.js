@@ -156,6 +156,26 @@ export const qldFacts = {
           quote: "From 1 July 2026, parents and guardians can be fined for allowing their child to ride an illegal device."
         }
       ]
+    },
+    {
+      id: "qld.modified_illegal",
+      label: "Modified e-bikes",
+      value: "Illegal to ride in public",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.qld.road-use-act-1995",
+          quote: "complies with the EPAC standard in force when the vehicle was manufactured"
+        },
+        {
+          id: "src.qld.ebike-rules",
+          quote: "The EN 15194 standard does not allow tampering of devices after being manufactured."
+        },
+        {
+          id: "src.qld.ebike-rules",
+          quote: "modifications like after-market conversion kits are not compliant with the standard"
+        }
+      ]
     }
   ]
 }

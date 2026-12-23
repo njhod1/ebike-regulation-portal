@@ -27,6 +27,17 @@ export const vic = {
     { label: 'Standard', value: 'EN 15194' },
   ],
 
+  modifiedWarning: {
+    text: [
+      "Victoria Police says an e-bike is illegal to ride on public roads and areas as a bicycle if it has a switch that overrides the power limit, a motor over 250 W, or a motor that keeps going past 25 km/h.",
+      "It is treated as an unregistered motor vehicle that cannot be registered. It can only be ridden on private property, and riding it in public can mean fines for an unregistered vehicle and for driving without a licence.",
+    ],
+    source: {
+      label: "Victoria Police, Electric bike safety",
+      url: "https://www.police.vic.gov.au/e-bike-safety",
+    },
+  },
+
   keyDates: [
     {
       date: 'Dec 2025',

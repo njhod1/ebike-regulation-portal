@@ -140,6 +140,30 @@ export const vicFacts = {
           quote: "significant fines of over $1000 apply."
         }
       ]
+    },
+    {
+      id: "vic.modified_illegal",
+      label: "Modified e-bikes",
+      value: "Illegal to ride in public as a bicycle",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.cth.adr-definitions",
+          quote: "means an electrically-powered pedal cycle with a maximum continuous rated power of 250W"
+        },
+        {
+          id: "src.vic.police-ebike-safety",
+          quote: "E-bikes with the following modifications are illegal to ride on public roads and areas as a bicycle"
+        },
+        {
+          id: "src.vic.police-ebike-safety",
+          quote: "toggle switches to override the power and wattage limits"
+        },
+        {
+          id: "src.vic.transport-electric-bikes",
+          quote: "have toggle switches or other tampering that allows the e-bike to override the legal power and wattage limits"
+        }
+      ]
     }
   ]
 }

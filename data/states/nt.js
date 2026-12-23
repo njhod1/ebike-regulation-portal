@@ -25,6 +25,17 @@ export const nt = {
     { label: 'Footpaths', value: 'All ages' },
   ],
 
+  modifiedWarning: {
+    text: [
+      "An e-bike modified past the legal limits, 250 W continuous for a pedelec and a motor that cuts out at 25 km/h, is treated in the NT as a non-complying motor vehicle.",
+      "It cannot be ridden on roads, paths or other public places unless the Registrar of Motor Vehicles has granted an exemption. Riders can be fined for an unregistered or uninsured vehicle.",
+    ],
+    source: {
+      label: "Northern Territory Government, Electric scooters and bikes",
+      url: "https://nt.gov.au/driving/safety/electric-scooters-and-bikes",
+    },
+  },
+
   keyDates: [],
 
   compliance: {

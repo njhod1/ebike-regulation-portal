@@ -25,6 +25,17 @@ export const tas = {
     { label: 'Footpaths', value: 'All ages' },
   ],
 
+  modifiedWarning: {
+    text: [
+      "An e-bike that goes past the legal limits, 250 W continuous for a pedelec and a motor that cuts out at 25 km/h, must not be used on public roads in Tasmania.",
+      "Tasmania's Road Safety Advisory Council lists bikes modified to bypass the speed or power limits, and bikes converted with an online kit, among those that may be illegal in public. They may be treated as unregistered, uninsured motor vehicles, with significant penalties, and may be seized.",
+    ],
+    source: {
+      label: "Road Safety Advisory Council (Tas), E-bikes",
+      url: "https://rsac.tas.gov.au/e-bikes/",
+    },
+  },
+
   keyDates: [],
 
   compliance: {
