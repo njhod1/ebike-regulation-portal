@@ -35,6 +35,15 @@ export const actFacts = {
       tier: "official",
       published_on: "2026-12-14",
       accessed_on: "2026-12-18"
+    },
+    {
+      id: "src.act.policing-2026-06-12",
+      url: "https://police.act.gov.au/news/2026-media-releases/june/act-policing-to-target-trailbike-and-e-rideable-compliance",
+      publisher: "ACT Policing",
+      title: "ACT Policing to target trailbike and e-rideable compliance",
+      tier: "official",
+      published_on: "2026-06-12",
+      accessed_on: "2026-12-23"
     }
   ],
   facts: [
@@ -103,6 +112,26 @@ export const actFacts = {
         {
           id: "src.act.cycling-in-canberra",
           quote: "When riding on a footpath or shared path, please keep to the left and give way to pedestrians."
+        }
+      ]
+    },
+    {
+      id: "act.modified_illegal",
+      label: "Modified e-bikes",
+      value: "Not legal once the bike goes past the legal e-bike limits",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.cth.adr-definitions",
+          quote: "means an electrically-powered pedal cycle with a maximum continuous rated power of 250W"
+        },
+        {
+          id: "src.act.cycling-in-canberra",
+          quote: "do not meet ACT requirements may be classified as motor vehicles"
+        },
+        {
+          id: "src.act.policing-2026-06-12",
+          quote: "trailbikes or modified e-bikes will be seized and charges laid if inappropriate or illegal use is determined"
         }
       ]
     }

@@ -85,6 +85,22 @@ export const saFacts = {
           quote: "Cuts off once the cycle reaches 25 km/h or the cyclist is not pedalling and the travel speed exceeds 6 km/h."
         }
       ]
+    },
+    {
+      id: "sa.modified_illegal",
+      label: "Modified e-bikes",
+      value: "Not legal once the bike goes past the legal e-bike limits",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.cth.adr-definitions",
+          quote: "means an electrically-powered pedal cycle with a maximum continuous rated power of 250W"
+        },
+        {
+          id: "src.sa.riding-power-assisted-bicycle",
+          quote: "are also illegal and cannot be ridden on South Australian roads"
+        }
+      ]
     }
   ]
 }

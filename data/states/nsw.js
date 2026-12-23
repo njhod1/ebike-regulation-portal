@@ -16,7 +16,7 @@ export const nsw = {
   alertBanner: {
     show: true,
     color: 'red',
-    text: '250W + EN 15194 IS THE NSW STANDARD · ILLEGAL E-BIKES CAN BE SEIZED AND CRUSHED (FROM 21 AUG 2026)',
+    text: '250W + EN 15194 IS THE NSW STANDARD · MODIFIED E-BIKES ARE NOT LEGAL · ILLEGAL E-BIKES CAN BE SEIZED AND CRUSHED',
   },
 
   stats: [
@@ -25,6 +25,26 @@ export const nsw = {
     { label: 'Min Age', value: 'None' },
     { label: 'Penalty', value: 'Seizure' },
   ],
+
+  modifiedWarning: {
+    text: [
+      'An e-bike that has been unlocked, derestricted or fitted with a kit that takes it past the legal limits is illegal on NSW roads and public paths. That means a motor over 500 W, or motor help that continues above 25 km/h.',
+      'A motor that can make more than 500 W is still illegal even if software holds it at 500 W or less.',
+      'Riding one can bring penalties for an unregistered, uninsured motor vehicle, and police can seize the bike and have it crushed.',
+    ],
+    buying: {
+      checks: [
+        'Look for the EN 15194 mark, and ask the retailer to confirm the bike meets that standard.',
+        'Look up the bike and its battery on the NSW Fair Trading public register of certified and approved models. Stickers can be faked.',
+        'Avoid a bike sold as "unlockable". Once it is unlocked past the limits, it is illegal.',
+        'Buying second-hand? Have a professional check it. Avoid second-hand batteries and DIY conversion kits.',
+      ],
+    },
+    source: {
+      label: 'NSW Government, E-bike FAQs',
+      url: 'https://www.nsw.gov.au/driving-boating-and-transport/bikes-e-bikes-e-scooters/bicycles-electric-bikes/e-bike-faqs',
+    },
+  },
 
   keyDates: [
     {
@@ -148,6 +168,12 @@ export const nsw = {
   ],
 
   notices: [
+    {
+      date: '22 Dec 2026',
+      title: '18 E-Bikes Seized in Newcastle and the Hunter Before Christmas',
+      text: 'NSW Police and Transport for NSW seized 18 e-bikes and two e-scooters in an eight-hour Operation E-Voltage patrol on Tuesday 22 December. Police said none of them met NSW requirements, and 17 of the e-bikes had been modified to keep assisting the rider past 25 km/h. The operation led to seven charges, 23 penalty notices and 38 cautions. Police urged parents to make sure a bike complies with NSW standards, warned that illegal bikes can be seized and destroyed, and said patrols will continue over the holidays.',
+      url: 'https://newy.com.au/2026/12/23/police-seize-18-e-bikes-across-newcastle-and-the-hunter-as-parents-warned-ahead-of-christmas/',
+    },
     {
       date: '12 Nov 2026',
       title: 'Minimum Age for E-Bikes Delayed',

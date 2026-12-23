@@ -40,7 +40,7 @@ export const nswFacts = {
       title: 'E-bike FAQs',
       tier: 'official',
       published_on: '2026-09-23', // page modified date
-      accessed_on: '2026-12-17',
+      accessed_on: '2026-12-22',
     },
     {
       id: 'src.nsw.release-2026-05-28',
@@ -64,6 +64,17 @@ export const nswFacts = {
         { id: 'src.nsw.road-rules-2014', quote: 'the vehicle has a maximum continuous rated power of 500 watts' },
         { id: 'src.nsw.road-rules-2014', quote: 'are repealed on 28 February 2029 at the end of the day' },
         { id: 'src.nsw.ebike-faqs', quote: 'E-bikes powered up to 500W are currently legal to ride on NSW roads.' },
+      ],
+    },
+    {
+      id: 'nsw.modified_illegal',
+      label: 'Modified e-bikes',
+      value: 'Illegal once the bike no longer meets the legal e-bike definition',
+      legal_status: 'enacted',
+      sources: [
+        { id: 'src.nsw.road-rules-2014', quote: 'the vehicle has a maximum continuous rated power of 500 watts' },
+        { id: 'src.nsw.ebike-faqs', quote: 'If an e-bike is modified so that it no longer complies with the definition of a legal type of e-bike' },
+        { id: 'src.nsw.ebike-faqs', quote: 'limited by software to operate at 500 watts or lower, it is still illegal' },
       ],
     },
     {

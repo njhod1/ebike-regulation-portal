@@ -27,6 +27,17 @@ export const wa = {
     { label: 'Footpaths', value: 'Shared paths' },
   ],
 
+  modifiedWarning: {
+    text: [
+      "In WA the motor limit is 250 W for a pedalec that meets EN 15194, and its motor must cut out at 25 km/h. An e-bike modified past those limits no longer meets the rules.",
+      "The Road Safety Commission says an e-bike that does not meet WA rules is illegal to use on public roads or paths.",
+    ],
+    source: {
+      label: "Road Safety Commission WA, eBike rules (PDF)",
+      url: "https://www.wa.gov.au/system/files/2025-12/road_safety_commission_ebike_rules.pdf",
+    },
+  },
+
   keyDates: [
     {
       date: 'Dec 2025',

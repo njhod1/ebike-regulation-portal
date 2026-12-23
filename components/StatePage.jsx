@@ -1,5 +1,6 @@
 import StatBox from '@/components/ui/StatBox'
 import RealRiskSection from '@/components/page-sections/RealRiskSection'
+import ModifiedWarning from '@/components/page-sections/ModifiedWarning'
 import KeyDatesTimeline from '@/components/page-sections/KeyDatesTimeline'
 import ComplianceStickerSection from '@/components/page-sections/ComplianceStickerSection'
 import SeizureSection from '@/components/page-sections/SeizureSection'
@@ -28,6 +29,7 @@ export default function StatePage({ stateData }) {
     notices,
     reporting,
     realRisk,
+    modifiedWarning,
   } = stateData
 
   return (
@@ -59,6 +61,8 @@ export default function StatePage({ stateData }) {
               <StatBox key={i} label={stat.label} value={stat.value} />
             ))}
           </div>
+
+          <ModifiedWarning config={modifiedWarning} />
 
           <RealRiskSection stateName={name} realRisk={realRisk} />
 

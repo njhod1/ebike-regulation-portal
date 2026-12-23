@@ -3,6 +3,7 @@ import { ALL_STATES } from '@/data/index.js'
 import { SITE_URL, REVIEW_YEAR } from '@/lib/site'
 import { GUIDES } from '@/lib/guides'
 import SupportLink from '@/components/SupportLink'
+import ModifiedWarning from '@/components/page-sections/ModifiedWarning'
 
 const websiteJsonLd = {
   '@context': 'https://schema.org',
@@ -11,6 +12,21 @@ const websiteJsonLd = {
   url: SITE_URL,
   description: 'Is your e-bike legal or illegal? E-bike (ebike) rules for every Australian state and territory.',
   inLanguage: 'en-AU',
+}
+
+// National wording only. Each state page carries its own limits, penalties and source.
+const nationalModifiedWarning = {
+  title: 'Modified e-bikes are not legal in any state',
+  text: [
+    'Many e-bikes sold as 250W can be unlocked. An e-bike that has been unlocked, derestricted or fitted with a kit that takes it past the legal limits cannot be ridden as a bicycle on public roads or paths anywhere in Australia.',
+    'The national vehicle standard limits a pedal-assist e-bike to 250 W continuous power, with a motor that cuts out at 25 km/h. NSW also tolerates motors up to 500 W until the end of 28 Feb 2029.',
+    'Past those limits it can be treated as an unregistered motor vehicle. Choose your state below for its rules, penalties and a checklist for parents buying a bike.',
+  ],
+  buying: null, // keep the home page short; the checklist is on each state page and /is-my-ebike-legal
+  source: {
+    label: 'National vehicle standard, definitions (Federal Register of Legislation)',
+    url: 'https://www.legislation.gov.au/F2005L03850/2025-12-06/2025-12-06/text/original/epub/OEBPS/document_1/document_1.html',
+  },
 }
 
 const faqs = [
@@ -59,7 +75,7 @@ export default function HomePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <div className="bg-red-700 text-white py-3 text-center font-bold px-4 text-xs sm:text-sm print:hidden">
-        250W LIMIT AND EN 15194 · CHECK YOUR STATE FOR LOCAL ENFORCEMENT RULES
+        250W LIMIT AND EN 15194 · MODIFIED E-BIKES ARE NOT LEGAL · CHECK YOUR STATE FOR LOCAL ENFORCEMENT RULES
       </div>
 
       <main className="max-w-6xl mx-auto p-4 sm:p-6">
@@ -75,9 +91,7 @@ export default function HomePage() {
           </Link>
         </header>
 
-        <p className="max-w-3xl mx-auto -mt-6 mb-12 bg-amber-50 border-l-4 border-amber-700 rounded-r-xl p-4 text-amber-950 text-sm sm:text-base leading-relaxed">
-          <strong>Many e-bikes sold as 250W can be unlocked.</strong> An unlocked bike is illegal in public, and since 24 Dec 2025 imported e-bikes must meet EN 15194 to be treated as bicycles.
-        </p>
+        <ModifiedWarning config={nationalModifiedWarning} />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-16">
           {ALL_STATES.map((state) => (

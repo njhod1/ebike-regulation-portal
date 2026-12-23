@@ -85,6 +85,26 @@ export const ntFacts = {
           quote: "receive a fine for driving an unregistered or uninsured motor vehicle"
         }
       ]
+    },
+    {
+      id: "nt.modified_illegal",
+      label: "Modified e-bikes",
+      value: "Not legal once the bike goes past the legal e-bike limits",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.cth.adr-definitions",
+          quote: "means an electrically-powered pedal cycle with a maximum continuous rated power of 250W"
+        },
+        {
+          id: "src.nt.electric-scooters-and-bikes",
+          quote: "exceeds these limits or does not meet one of the definitions above"
+        },
+        {
+          id: "src.nt.electric-scooters-and-bikes",
+          quote: "You can't ride a non-complying motor vehicle on roads, paths or other public places"
+        }
+      ]
     }
   ]
 }
