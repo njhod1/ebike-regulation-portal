@@ -18,7 +18,7 @@ export const waFacts = {
       publisher: "WA Legislation",
       title: "Road Traffic Code 2000 (WA), version 05-aa0-00",
       tier: "primary",
-      accessed_on: "2026-12-20"
+      accessed_on: "2026-12-24"
     },
     {
       id: "src.wa.road-traffic-admin-regs-2014",
@@ -26,7 +26,7 @@ export const waFacts = {
       publisher: "WA Legislation",
       title: "Road Traffic (Administration) Regulations 2014 (WA), version 00-ay0-00",
       tier: "primary",
-      accessed_on: "2026-12-20"
+      accessed_on: "2026-12-24"
     },
     {
       id: "src.wa.rsc-ebike-rules",
@@ -34,7 +34,7 @@ export const waFacts = {
       publisher: "Road Safety Commission (WA)",
       title: "eBike rules (PDF)",
       tier: "official",
-      accessed_on: "2026-12-20"
+      accessed_on: "2026-12-24"
     }
   ],
   facts: [

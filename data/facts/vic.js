@@ -25,7 +25,7 @@ export const vicFacts = {
       publisher: "Federal Register of Legislation",
       title: "Vehicle Standard (Australian Design Rule – Definitions and Vehicle Categories) 2005 (Cth), compilation C16 (6 Dec 2025)",
       tier: "primary",
-      accessed_on: "2026-12-20"
+      accessed_on: "2026-12-24"
     },
     {
       id: "src.vic.police-ebike-safety",
@@ -42,7 +42,7 @@ export const vicFacts = {
       publisher: "Department of Transport and Planning (Vic)",
       title: "Electric bikes",
       tier: "official",
-      accessed_on: "2026-12-20"
+      accessed_on: "2026-12-24"
     }
   ],
   facts: [

@@ -25,7 +25,7 @@ export const ntFacts = {
       publisher: "Federal Register of Legislation",
       title: "Vehicle Standard (Australian Design Rule – Definitions and Vehicle Categories) 2005 (Cth), compilation C16 (6 Dec 2025)",
       tier: "primary",
-      accessed_on: "2026-12-20"
+      accessed_on: "2026-12-24"
     },
     {
       id: "src.nt.electric-scooters-and-bikes",
@@ -34,7 +34,7 @@ export const ntFacts = {
       title: "Electric scooters and bikes",
       tier: "official",
       published_on: "2026-08-25",
-      accessed_on: "2026-12-20"
+      accessed_on: "2026-12-24"
     }
   ],
   facts: [
