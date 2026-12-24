@@ -25,7 +25,7 @@ export const actFacts = {
       publisher: "Federal Register of Legislation",
       title: "Vehicle Standard (Australian Design Rule – Definitions and Vehicle Categories) 2005 (Cth), compilation C16 (6 Dec 2025)",
       tier: "primary",
-      accessed_on: "2026-12-20"
+      accessed_on: "2026-12-24"
     },
     {
       id: "src.act.cycling-in-canberra",
@@ -34,7 +34,7 @@ export const actFacts = {
       title: "Cycling in Canberra",
       tier: "official",
       published_on: "2026-12-14",
-      accessed_on: "2026-12-18"
+      accessed_on: "2026-12-24"
     },
     {
       id: "src.act.policing-2026-06-12",
@@ -43,7 +43,7 @@ export const actFacts = {
       title: "ACT Policing to target trailbike and e-rideable compliance",
       tier: "official",
       published_on: "2026-06-12",
-      accessed_on: "2026-12-23"
+      accessed_on: "2026-12-24"
     }
   ],
   facts: [

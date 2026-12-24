@@ -28,7 +28,7 @@ export const act = {
   modifiedWarning: {
     text: [
       "In the ACT the motor limit is 250 W for a pedelec, and the motor must cut out at 25 km/h. An e-bike modified past those limits no longer counts as a bicycle and may be classed as a motor vehicle, which needs registration and a licence.",
-      "ACT Policing said in June 2026 that modified e-bikes will be seized and charges laid if inappropriate or illegal use is found.",
+      "The ACT Police Minister said in June 2026 that, where appropriate, modified e-bikes will be seized and charges laid if inappropriate or illegal use is found.",
     ],
     source: {
       label: "ACT Policing, 12 June 2026",
