@@ -66,6 +66,14 @@ export const vic = {
     url: 'https://lens.monash.edu/e-micromobility-is-booming-but-so-are-injuries/',
   },
 
+  electricDirtBikes: {
+    text: "Victoria Police says bikes over the e-bike power and speed limits are non-compliant motor vehicles that cannot be registered. They can only be ridden on private property. Riding one on a road or footpath can mean a fine for an unregistered vehicle.",
+    source: {
+      label: "Victoria Police, Electric bike safety",
+      url: "https://www.police.vic.gov.au/e-bike-safety",
+    },
+  },
+
   reporting: {
     policeNonEmergency: '131 444',
     policeOnlineForm: {

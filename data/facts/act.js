@@ -134,6 +134,22 @@ export const actFacts = {
           quote: "trailbikes or modified e-bikes will be seized and charges laid if inappropriate or illegal use is determined"
         }
       ]
+    },
+    {
+      id: "act.electric_dirt_bikes",
+      label: "Electric dirt bikes and motorbikes",
+      value: "Not permitted in suburban parks, reserves or ovals",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.cth.adr-definitions",
+          quote: "means an electrically-powered pedal cycle with a maximum continuous rated power of 250W"
+        },
+        {
+          id: "src.act.policing-2026-06-12",
+          quote: "riding motorcycles (electric or petrol) in suburban off-road areas such as parks, reserves and ovals is not permitted"
+        }
+      ]
     }
   ]
 }

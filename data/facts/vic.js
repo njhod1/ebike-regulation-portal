@@ -164,6 +164,26 @@ export const vicFacts = {
           quote: "have toggle switches or other tampering that allows the e-bike to override the legal power and wattage limits"
         }
       ]
+    },
+    {
+      id: "vic.electric_dirt_bikes",
+      label: "Electric dirt bikes and motorbikes",
+      value: "Non-compliant motor vehicles; private property only",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.cth.adr-definitions",
+          quote: "means an electrically-powered pedal cycle with a maximum continuous rated power of 250W"
+        },
+        {
+          id: "src.vic.police-ebike-safety",
+          quote: "These are considered non-compliant motor vehicles and cannot be legally registered."
+        },
+        {
+          id: "src.vic.police-ebike-safety",
+          quote: "You can only ride these types bikes on private property."
+        }
+      ]
     }
   ]
 }

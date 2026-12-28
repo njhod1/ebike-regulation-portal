@@ -58,6 +58,14 @@ export const nt = {
     url: 'https://www.cdu.edu.au/news/research-reveals-electric-scooter-injury-impacts-darwin',
   },
 
+  electricDirtBikes: {
+    text: "A bike over the e-bike limits is a non-complying motor vehicle in the NT. It cannot be ridden on roads, paths or other public places without an exemption from the Registrar of Motor Vehicles. Riders can be fined for an unregistered or uninsured vehicle, and for riding unlicensed.",
+    source: {
+      label: "Northern Territory Government, Electric scooters and bikes",
+      url: "https://nt.gov.au/driving/safety/electric-scooters-and-bikes",
+    },
+  },
+
   reporting: {
     policeNonEmergency: '131 444',
     policeOnlineForm: {

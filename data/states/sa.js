@@ -71,6 +71,14 @@ export const sa = {
     url: 'https://daily.raa.com.au/face-the-facts-about-sas-e-scooter-laws/',
   },
 
+  electricDirtBikes: {
+    text: "Electric bikes with a higher power output, or that work without pedalling, are illegal on South Australian roads and road-related areas. SA Police says electric motorbikes do not comply with the road rules, and may be treated as motor vehicles that need a licence, registration and insurance.",
+    source: {
+      label: "SA Police, 7 October 2026",
+      url: "https://www.police.sa.gov.au/sa-police-news-assets/southern-police-district/bikes-seized-and-riders-arrested-at-hove",
+    },
+  },
+
   reporting: {
     policeNonEmergency: '131 444',
     policeOnlineForm: {

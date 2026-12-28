@@ -58,6 +58,14 @@ export const tas = {
     url: 'https://www.aihw.gov.au/reports/injury/e-scooter-e-bike-injuries-deaths-in-australia',
   },
 
+  electricDirtBikes: {
+    text: "Tasmania's Road Safety Advisory Council says a bike with a motor over 250 W, or one that reaches full speed on the throttle without pedalling, may be illegal in public spaces. It may be treated as an unregistered, uninsured motor vehicle, and may be seized.",
+    source: {
+      label: "Road Safety Advisory Council (Tas), E-bikes",
+      url: "https://rsac.tas.gov.au/e-bikes/",
+    },
+  },
+
   reporting: {
     policeNonEmergency: '131 444',
     policeOnlineForm: {

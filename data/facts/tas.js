@@ -119,6 +119,30 @@ export const tasFacts = {
           quote: "E-bikes that do not meet these requirements must not be used on public roads."
         }
       ]
+    },
+    {
+      id: "tas.electric_dirt_bikes",
+      label: "Electric dirt bikes and motorbikes",
+      value: "Not legal e-bikes; may be treated as unregistered motor vehicles",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.cth.adr-definitions",
+          quote: "means an electrically-powered pedal cycle with a maximum continuous rated power of 250W"
+        },
+        {
+          id: "src.tas.rsac-ebikes",
+          quote: "Has a motor exceeding 250 watts"
+        },
+        {
+          id: "src.tas.rsac-ebikes",
+          quote: "Can be ridden at full speed using a throttle without pedalling"
+        },
+        {
+          id: "src.tas.rsac-ebikes",
+          quote: "may lead to the device being seized"
+        }
+      ]
     }
   ]
 }

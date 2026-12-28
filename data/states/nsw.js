@@ -109,6 +109,14 @@ export const nsw = {
     url: 'https://cityhub.com.au/77-increase-in-injuries-4-lives-lost-public-concern-over-e-bikes-mounts/',
   },
 
+  electricDirtBikes: {
+    text: 'An electric motorbike that runs on the throttle alone is not a legal e-bike. NSW says e-bikes that work on a throttle without pedalling can only be ridden on private property, and motorcycles must be registered and insured, with a licensed rider, to use the road network. Police can seize illegal ones and have them crushed.',
+    source: {
+      label: 'NSW Government, E-bike FAQs',
+      url: 'https://www.nsw.gov.au/driving-boating-and-transport/bikes-e-bikes-e-scooters/bicycles-electric-bikes/e-bike-faqs',
+    },
+  },
+
   reporting: {
     policeNonEmergency: '131 444',
     policeOnlineForm: null,

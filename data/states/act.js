@@ -58,6 +58,14 @@ export const act = {
     url: 'https://www.canberratimes.com.au/story/8272983/canberras-real-e-scooter-injury-toll-revealed/',
   },
 
+  electricDirtBikes: {
+    text: "Riding any motorcycle, electric or petrol, in suburban off-road areas such as parks, reserves and ovals is not permitted anywhere in the ACT. Police can seize the bike and lay charges.",
+    source: {
+      label: "ACT Policing, 12 June 2026",
+      url: "https://police.act.gov.au/news/2026-media-releases/june/act-policing-to-target-trailbike-and-e-rideable-compliance",
+    },
+  },
+
   reporting: {
     policeNonEmergency: '131 444',
     policeOnlineForm: {

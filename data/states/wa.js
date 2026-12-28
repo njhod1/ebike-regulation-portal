@@ -76,6 +76,14 @@ export const wa = {
     url: 'https://www.abc.net.au/news/2025-12-04/e-rideables-inquiry-calls-for-wide-ranging-changes-to-wa-laws/106099232',
   },
 
+  electricDirtBikes: {
+    text: "An e-bike that does not meet WA rules is illegal on public roads and paths. Under WA's trail bike rules, a rider without a motorcycle licence can only use a permitted off-road vehicle area, or private property with the owner's permission. Unauthorised riding on public land can bring a fine of up to $2,000, and rangers and police can confiscate the bike.",
+    source: {
+      label: "WA Government, Off-road vehicles",
+      url: "https://www.wa.gov.au/government/publications/road-vehicles-western-australia-information-trail-bike-and-quad-bike-riders",
+    },
+  },
+
   reporting: {
     policeNonEmergency: '131 444',
     policeOnlineForm: {

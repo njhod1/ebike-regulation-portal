@@ -85,6 +85,14 @@ export const qld = {
     url: 'https://www.racq.com.au/news/advocacy/reform-critical-after-qld-e-mobility-injuries-almost-double',
   },
 
+  electricDirtBikes: {
+    text: "The Queensland Government says some vehicles that look like e-bikes are actually electric motorcycles. They need registration, insurance and a licence on the road, and are not allowed on paths. Those that cannot be registered cannot be used in any public place. Police can seize and destroy illegal devices.",
+    source: {
+      label: "Queensland Government, E-bike rules",
+      url: "https://www.qld.gov.au/transport/safety/rules/wheeled-devices/electric-bicycle-rules",
+    },
+  },
+
   reporting: {
     policeNonEmergency: '131 444 (Policelink)',
     policeOnlineForm: null,
