@@ -17,7 +17,7 @@ The real hazard behind the site is bikes sold as 250W that can be unlocked or mo
 2. Agents report; you check. Re-open key sources yourself. An agent result under a couple of minutes, or one that never opened a primary source, is not a result.
 3. Edit `data/states/*.js` (keyDates for laws in force, notices for enforcement/statements, each with a source URL you opened, newest first).
 4. `npm run build`. If anything changes the national picture, check `National Flyer Source.txt` and rebuild the PDF (xelatex twice, render to PNG, confirm exactly 1 page).
-5. Bump `LAST_REVIEWED` in `lib/site.js` to the run date. It drives the "last reviewed" line, the structured-data `dateModified` and the sitemap `lastModified`.
+5. Bump `LAST_REVIEWED` in `lib/site.js` to the run date. It drives the "last reviewed" line and the year in page titles. The sitemap dates are separate: `npm run build` updates `data/page-dates.json` for each page whose wording changed, so commit that file with your changes and never edit it by hand.
 6. New branch, PR to main (see CLAUDE.md for the git rules). Put what you opened per item in the PR description. Don't merge unless the owner says so.
 
 ## Sourced facts (fact kit)
