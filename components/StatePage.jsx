@@ -28,6 +28,7 @@ export default function StatePage({ stateData }) {
     flyer,
     notices,
     reporting,
+    electricDirtBikes,
     realRisk,
     modifiedWarning,
   } = stateData
@@ -72,7 +73,7 @@ export default function StatePage({ stateData }) {
             <div className="lg:col-span-2 space-y-8 sm:space-y-10">
               <ComplianceStickerSection compliance={compliance} stateName={name} />
               <SeizureSection seizure={seizure} />
-              <ReportingSection reporting={reporting} />
+              <ReportingSection reporting={reporting} electricDirtBikes={electricDirtBikes} />
               <EnforcementNotices notices={notices} />
             </div>
 

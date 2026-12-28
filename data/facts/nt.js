@@ -105,6 +105,26 @@ export const ntFacts = {
           quote: "You can't ride a non-complying motor vehicle on roads, paths or other public places"
         }
       ]
+    },
+    {
+      id: "nt.electric_dirt_bikes",
+      label: "Electric dirt bikes and motorbikes",
+      value: "Non-complying motor vehicles; not allowed on roads, paths or public places without an exemption",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.cth.adr-definitions",
+          quote: "means an electrically-powered pedal cycle with a maximum continuous rated power of 250W"
+        },
+        {
+          id: "src.nt.electric-scooters-and-bikes",
+          quote: "You can't ride a non-complying motor vehicle on roads, paths or other public places"
+        },
+        {
+          id: "src.nt.electric-scooters-and-bikes",
+          quote: "receive a fine for driving unlicensed if you do not hold a driver licence or learner licence"
+        }
+      ]
     }
   ]
 }

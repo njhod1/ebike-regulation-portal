@@ -35,6 +35,14 @@ export const waFacts = {
       title: "eBike rules (PDF)",
       tier: "official",
       accessed_on: "2026-12-24"
+    },
+    {
+      id: "src.wa.orv-guide",
+      url: "https://www.wa.gov.au/government/publications/road-vehicles-western-australia-information-trail-bike-and-quad-bike-riders",
+      publisher: "Government of Western Australia",
+      title: "Off-road Vehicles in Western Australia: Information for trail bike and quad bike riders",
+      tier: "official",
+      accessed_on: "2026-12-28"
     }
   ],
   facts: [
@@ -115,6 +123,30 @@ export const waFacts = {
         {
           id: "src.wa.rsc-ebike-rules",
           quote: "If your eBike doesn’t meet WA rules, it is illegal to use on public roads or paths."
+        }
+      ]
+    },
+    {
+      id: "wa.electric_dirt_bikes",
+      label: "Electric dirt bikes and motorbikes",
+      value: "Not legal e-bikes; unlicensed riders only in permitted off-road areas or on private property",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.wa.road-traffic-admin-regs-2014",
+          quote: "for a pedalec — 250 W"
+        },
+        {
+          id: "src.wa.orv-guide",
+          quote: "can only be legally ridden in permitted ORV areas"
+        },
+        {
+          id: "src.wa.orv-guide",
+          quote: "There are fines of up to $2000 for the unauthorised use of a vehicle on public land."
+        },
+        {
+          id: "src.wa.orv-guide",
+          quote: "police can confiscate trail or quad bikes"
         }
       ]
     }

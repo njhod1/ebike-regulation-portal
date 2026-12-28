@@ -1,7 +1,7 @@
 import SectionHeader from '@/components/ui/SectionHeader'
 import { Phone, ExternalLink, ShieldAlert } from 'lucide-react'
 
-export default function ReportingSection({ reporting }) {
+export default function ReportingSection({ reporting, electricDirtBikes }) {
   if (!reporting) return null
   const { policeNonEmergency, policeOnlineForm, fairTrading } = reporting
 
@@ -35,6 +35,21 @@ export default function ReportingSection({ reporting }) {
           <p className="text-xs font-black text-slate-500 uppercase tracking-widest mb-2">Prefer to stay anonymous?</p>
           <p className="text-sm text-slate-700">Call Crime Stoppers on <strong>1800 333 000</strong> — a national, anonymous tip line for reporting a pattern of illegal riding or sales.</p>
         </div>
+
+        {electricDirtBikes && (
+          <div>
+            <p className="text-xs font-black text-slate-500 uppercase tracking-widest mb-2">Electric dirt bikes aren&apos;t e-bikes</p>
+            <p className="text-sm text-slate-700 mb-1">{electricDirtBikes.text} Report them using the police contacts above.</p>
+            <a
+              href={electricDirtBikes.source.url}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 text-blue-600 hover:underline font-bold text-sm mt-1"
+            >
+              <ExternalLink size={14} /> Source: {electricDirtBikes.source.label}
+            </a>
+          </div>
+        )}
 
         {fairTrading && (
           <div>

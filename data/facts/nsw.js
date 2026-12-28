@@ -147,5 +147,16 @@ export const nswFacts = {
         { id: 'src.nsw.road-transport-general-reg-2021', quote: 'Level 5 means a penalty of $434' },
       ],
     },
+    {
+      id: 'nsw.electric_dirt_bikes',
+      label: 'Electric dirt bikes and motorbikes',
+      value: 'Not legal e-bikes; motorcycles need registration, insurance and a licensed rider',
+      legal_status: 'enacted',
+      sources: [
+        { id: 'src.nsw.road-rules-2014', quote: 'the vehicle has a maximum continuous rated power of 500 watts' },
+        { id: 'src.nsw.ebike-faqs', quote: 'must be registered and insured, and require a licensed rider to be legally ridden on the road network' },
+        { id: 'src.nsw.ebike-faqs', quote: 'are illegal and can only be ridden on private property' },
+      ],
+    },
   ],
 }

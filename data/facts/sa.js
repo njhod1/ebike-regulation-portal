@@ -35,6 +35,15 @@ export const saFacts = {
       tier: "official",
       published_on: "2026-08-16",
       accessed_on: "2026-12-20"
+    },
+    {
+      id: "src.sa.police-2026-10-07",
+      url: "https://www.police.sa.gov.au/sa-police-news-assets/southern-police-district/bikes-seized-and-riders-arrested-at-hove",
+      publisher: "South Australia Police",
+      title: "Bikes seized and riders arrested at Hove",
+      tier: "official",
+      published_on: "2026-10-07",
+      accessed_on: "2026-12-28"
     }
   ],
   facts: [
@@ -99,6 +108,30 @@ export const saFacts = {
         {
           id: "src.sa.riding-power-assisted-bicycle",
           quote: "are also illegal and cannot be ridden on South Australian roads"
+        }
+      ]
+    },
+    {
+      id: "sa.electric_dirt_bikes",
+      label: "Electric dirt bikes and motorbikes",
+      value: "Not legal e-bikes; illegal on roads and road-related areas",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.cth.adr-definitions",
+          quote: "means an electrically-powered pedal cycle with a maximum continuous rated power of 250W"
+        },
+        {
+          id: "src.sa.riding-power-assisted-bicycle",
+          quote: "are also illegal and cannot be ridden on South Australian roads"
+        },
+        {
+          id: "src.sa.police-2026-10-07",
+          quote: "electric motorbikes and modified pushbikes do not comply with Australian Design Rules or road rules"
+        },
+        {
+          id: "src.sa.police-2026-10-07",
+          quote: "therefore requiring licensing, registration and insurance"
         }
       ]
     }

@@ -176,6 +176,30 @@ export const qldFacts = {
           quote: "modifications like after-market conversion kits are not compliant with the standard"
         }
       ]
+    },
+    {
+      id: "qld.electric_dirt_bikes",
+      label: "Electric dirt bikes and motorbikes",
+      value: "Electric motorcycles, not e-bikes; not allowed on paths",
+      legal_status: "enacted",
+      sources: [
+        {
+          id: "src.qld.road-use-act-1995",
+          quote: "complies with the EPAC standard in force when the vehicle was manufactured"
+        },
+        {
+          id: "src.qld.ebike-rules",
+          quote: "Some electric vehicles look like e-bikes but are actually electric motorcycles."
+        },
+        {
+          id: "src.qld.ebike-rules",
+          quote: "these vehicles need registration, insurance, and a licence"
+        },
+        {
+          id: "src.qld.ebike-rules",
+          quote: "it cannot be used on roads, paths, or any public place"
+        }
+      ]
     }
   ]
 }
