@@ -1,0 +1,70 @@
+{
+  "/": {
+    "date": "2026-12-23",
+    "hash": "556d00580b2b0247"
+  },
+  "/nsw": {
+    "date": "2026-12-23",
+    "hash": "ec553209465f94a0"
+  },
+  "/vic": {
+    "date": "2026-12-23",
+    "hash": "2ed5a8cce9f12563"
+  },
+  "/qld": {
+    "date": "2026-12-23",
+    "hash": "940b1500f41f82ae"
+  },
+  "/wa": {
+    "date": "2026-12-23",
+    "hash": "bc2d6823b37c49e9"
+  },
+  "/sa": {
+    "date": "2026-12-23",
+    "hash": "89494452bd871982"
+  },
+  "/tas": {
+    "date": "2026-12-23",
+    "hash": "98284beb4ffd2c81"
+  },
+  "/act": {
+    "date": "2026-12-24",
+    "hash": "bb80b79497b18367"
+  },
+  "/nt": {
+    "date": "2026-12-23",
+    "hash": "eb349fe6534e3c27"
+  },
+  "/is-my-ebike-legal": {
+    "date": "2026-11-15",
+    "hash": "bbeefaf66d15170a"
+  },
+  "/ebike-age-limits": {
+    "date": "2026-12-20",
+    "hash": "b8d13d0149f37e2b"
+  },
+  "/illegal-ebike-penalties": {
+    "date": "2026-12-20",
+    "hash": "c323e8b85a06b47f"
+  },
+  "/report-illegal-ebike": {
+    "date": "2026-11-15",
+    "hash": "b32d0f7a68a15b26"
+  },
+  "/ebike-law-changes": {
+    "date": "2026-12-02",
+    "hash": "3febdf673999eec7"
+  },
+  "/share": {
+    "date": "2026-11-15",
+    "hash": "f73d58aa3db058ae"
+  },
+  "/about": {
+    "date": "2026-11-15",
+    "hash": "9357e96cbb8ed5ad"
+  },
+  "/privacy": {
+    "date": "2026-11-15",
+    "hash": "ecccd46924e1440c"
+  }
+}

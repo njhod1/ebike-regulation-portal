@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { ALL_STATES } from '@/data/index.js'
-import { SITE_URL, LAST_REVIEWED, formatReviewed } from '@/lib/site'
+import { SITE_URL, formatReviewed } from '@/lib/site'
+import { pageDate } from '@/lib/page-dates'
 import { GUIDES } from '@/lib/guides'
 import SupportLink from '@/components/SupportLink'
 
@@ -13,7 +14,7 @@ export default function GuideShell({ path, title, name, description, intro, chil
     description,
     url,
     inLanguage: 'en-AU',
-    dateModified: LAST_REVIEWED,
+    dateModified: pageDate(path),
     breadcrumb: {
       '@type': 'BreadcrumbList',
       itemListElement: [
