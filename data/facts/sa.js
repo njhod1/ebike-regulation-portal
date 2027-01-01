@@ -17,7 +17,7 @@ export const saFacts = {
       publisher: "South Australian Legislation",
       title: "Australian Road Rules (SA)",
       tier: "primary",
-      accessed_on: "2026-12-20"
+      accessed_on: "2027-01-01"
     },
     {
       id: "src.cth.adr-definitions",
@@ -25,7 +25,7 @@ export const saFacts = {
       publisher: "Federal Register of Legislation",
       title: "Vehicle Standard (Australian Design Rule – Definitions and Vehicle Categories) 2005 (Cth), compilation C16 (6 Dec 2025)",
       tier: "primary",
-      accessed_on: "2026-12-24"
+      accessed_on: "2027-01-01"
     },
     {
       id: "src.sa.riding-power-assisted-bicycle",
@@ -34,16 +34,16 @@ export const saFacts = {
       title: "Riding a power-assisted bicycle",
       tier: "official",
       published_on: "2026-08-16",
-      accessed_on: "2026-12-20"
+      accessed_on: "2027-01-01"
     },
     {
-      id: "src.sa.police-2026-10-07",
-      url: "https://www.police.sa.gov.au/sa-police-news-assets/southern-police-district/bikes-seized-and-riders-arrested-at-hove",
+      id: "src.sa.police-2026-12-09",
+      url: "https://www.police.sa.gov.au/sa-police-news-assets/front-page-news/gifting-an-e-bike-this-christmas-make-sure-its-legal",
       publisher: "South Australia Police",
-      title: "Bikes seized and riders arrested at Hove",
+      title: "Gifting an e-bike this Christmas? Make sure it's legal",
       tier: "official",
-      published_on: "2026-10-07",
-      accessed_on: "2026-12-28"
+      published_on: "2026-12-09",
+      accessed_on: "2027-01-01"
     }
   ],
   facts: [
@@ -126,12 +126,12 @@ export const saFacts = {
           quote: "are also illegal and cannot be ridden on South Australian roads"
         },
         {
-          id: "src.sa.police-2026-10-07",
-          quote: "electric motorbikes and modified pushbikes do not comply with Australian Design Rules or road rules"
+          id: "src.sa.police-2026-12-09",
+          quote: "not every device marketed as an e-bike is legal to ride on South Australian roads and paths"
         },
         {
-          id: "src.sa.police-2026-10-07",
-          quote: "therefore requiring licensing, registration and insurance"
+          id: "src.sa.police-2026-12-09",
+          quote: "high-powered devices that are being marketed as e-bikes despite performing more like motorcycles"
         }
       ]
     }

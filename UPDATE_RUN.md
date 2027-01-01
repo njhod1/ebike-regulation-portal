@@ -28,7 +28,7 @@ Every state's key laws live in `data/facts/<state>.js` with a quote, a read date
 4. The PR's own "Check sources" run is the independent check that every quote is on its page. Fix any miss before asking to merge.
 
 ## Manual source check (whenever the PC session is connected, at most once every 3 days)
-Some sources block automated checks, so the weekly "Check sources" run lists them under **👀 Needs a manual look** instead of failing. They are listed in `data/facts/bot-blocked.js` (NSW and ACT legislation registers, Transport Canberra, the Federal Register, Transport Victoria, Transport Tasmania, nt.gov.au), plus every PDF source. When a session is running on Nigel's PC (Remote Control, folder `E:\Projects\ebike-regulation-portal`), and the last manual check was 3 or more days ago:
+Some sources block automated checks, so the weekly "Check sources" run lists them under **👀 Needs a manual look** instead of failing. They are listed in `data/facts/bot-blocked.js` (NSW and ACT legislation registers, Transport Canberra, the Federal Register, Transport Victoria, Transport Tasmania, nt.gov.au, SA Police), plus every PDF source. When a session is running on Nigel's PC (Remote Control, folder `E:\Projects\ebike-regulation-portal`), and the last manual check was 3 or more days ago:
 1. Open the latest "Check sources" run on GitHub Actions and take its "Needs a manual look" list. If no run is newer than the last manual check, use the list from `data/facts/bot-blocked.js` and the PDF sources in `data/facts/*.js`.
 2. Open each URL in Nigel's Chrome (not a headless browser: the NSW register blocks those). For `legislation.act.gov.au`, turn the Sydney VPN on if the page doesn't load; turn it off again for the Federal Register (`www.legislation.gov.au`), which blocks VPNs.
 3. For each source, confirm every quote that cites it (search `data/facts/*.js` for the source id) is still on the page, word for word.
@@ -41,7 +41,7 @@ The five guide pages (`/is-my-ebike-legal`, `/ebike-age-limits`, `/illegal-ebike
 
 ## Standing checklist
 - Verify every "in force" legal threshold against the current version of the legislation, not news. (We once published NSW's 250W limit as in force from 1 Mar 2026; the Road Rules still allow 500W until 28 Feb 2029.)
-- Open leads: NSW minimum-age decision; SA e-scooter/PMD review findings; Victorian petition #758 and Energy Safe Victoria battery decision; WA Ride Safe legislation and City of Perth e-scooter hire; QLD assurance scheme (verifier list, any start-date statement); NT (no reform found to mid-Nov 2026); ACCC national e-bike standard (consultation closed 30 Nov 2026; recommendations due early 2027).
+- Open leads: NSW minimum-age decision; SA e-scooter/PMD review findings; Victorian petition #758 and Energy Safe Victoria battery decision; WA Ride Safe legislation and City of Perth e-scooter hire; QLD assurance scheme (verifier list, rural permit details due late January 2027, label required from 1 Mar 2027); NT (no reform found to mid-Nov 2026); ACCC national e-bike standard (backed by ministers 8 Dec 2026; recommendations due early 2027).
 - Dependencies: `npm audit` and `npm outdated` each run. Stay on the latest stable Next.js; apply security fixes the same day. Run `npm run build` and `npm run lint` after any bump.
 - Sourced facts: the build prints freshness warnings (old reads, unopened legislation, review dates passed). Clear what you can.
 - Run roughly monthly. In between, check Search Console for the queries people use.

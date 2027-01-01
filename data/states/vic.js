@@ -141,6 +141,12 @@ export const vic = {
 
   notices: [
     {
+      date: '22 Dec 2026',
+      title: "Surf Coast Police Stop 150+ Riders and Visit Parents",
+      text: "Victoria Police said more than 150 e-bike riders have been stopped around Torquay and Geelong in an operation that runs through summer. Officers spoke to 23 parents, issued 13 penalty notices and impounded four e-bikes, two of them heavily modified. Police are using drones to find riders. Their message to parents: if you don't know whether an e-bike is legal, don't buy it.",
+      url: 'https://www.nationaltribune.com.au/police-put-breaks-on-e-bike-hoons-and-alert-parents-across-surf-coast/',
+    },
+    {
       date: '2 Oct 2026',
       title: 'Royal Melbourne Hospital/RACV Study: 1 in 4 Injured Riders Under Legal Age',
       text: 'A multicentre study led by Royal Melbourne Hospital and funded by RACV tracked 644 e-scooter and e-bike injuries across ambulance services and five Victorian emergency departments (Nov 2025–May 2026). Of 482 e-scooter riders treated, 133 (about 1 in 4) were under the legal riding age. Among hospitalised patients, 92% needed medical imaging, 58% underwent surgery, and 35 riders (5%) had life-threatening injuries — including one death. Researchers are calling for better injury monitoring and more study of how speed contributes to serious crashes.',
@@ -171,10 +177,10 @@ export const vic = {
       url: 'https://www.abc.net.au/news/2026-02-11/e-bike-sellers-fake-compliance-stickers-crackdown/106285924',
     },
     {
-      date: 'Dec 2025 – Nov 2026',
+      date: 'Dec 2025 – Dec 2026',
       title: 'FEDERAL: EN 15194 IMPORT STANDARD, ACCC FUNDING & NATIONAL STANDARD CONSULTATION',
-      text: 'From 24 December 2025, the Commonwealth requires EN 15194:2017 (or later) for all e-bikes imported as bicycles — agreed at the Infrastructure and Transport Ministers\' Meeting. Following the 30 July 2026 Consumer Affairs Ministers\' Meeting, the Government directed the ACCC to build a mandatory national e-bike safety standard under the Australian Consumer Law — the same sale rules in every state and territory, drawing "a firm line against high-powered, high-speed devices." That meeting also noted a separate $6.6 million Federal investment to strengthen Australia\'s broader product safety framework (reporting requirements, recalls, penalties and online-marketplace obligations) — not funding specific to the e-bike standard. On 6 November 2026, Assistant Minister Andrew Leigh announced the ACCC had opened a dedicated public consultation (closed 30 November 2026) on the proposed e-bike standard — covering EN 15194 compliance, power/speed limits, battery and charger safety, conversion kits, second-hand and hire e-bikes, and anti-tampering measures — backed by a separate $4.3 million in the most recent Budget specifically to develop it. Recommendations to government are expected in early 2027; the ACCC estimates e-bike injuries and fatalities cost the economy at least $28 million a year. NRMA reported at least 15 Australians died in e-mobility incidents in 2025.',
-      url: 'https://ministers.treasury.gov.au/ministers/andrew-leigh-2025/media-releases/protecting-australians-unsafe-e-bikes',
+      text: 'From 24 December 2025, the Commonwealth requires EN 15194:2017 (or later) for all e-bikes imported as bicycles — agreed at the Infrastructure and Transport Ministers\' Meeting. Following the 30 July 2026 Consumer Affairs Ministers\' Meeting, the Government directed the ACCC to build a mandatory national e-bike safety standard under the Australian Consumer Law — the same sale rules in every state and territory, drawing "a firm line against high-powered, high-speed devices." That meeting also noted a separate $6.6 million Federal investment to strengthen Australia\'s broader product safety framework (reporting requirements, recalls, penalties and online-marketplace obligations) — not funding specific to the e-bike standard. On 6 November 2026, Assistant Minister Andrew Leigh announced the ACCC had opened a dedicated public consultation (closed 30 November 2026) on the proposed e-bike standard — covering EN 15194 compliance, power/speed limits, battery and charger safety, conversion kits, second-hand and hire e-bikes, and anti-tampering measures — backed by a separate $4.3 million in the most recent Budget specifically to develop it. On 8 December 2026, federal, state and territory electrical safety ministers backed a mandatory national standard covering e-bikes, batteries, chargers, conversion kits and tampering devices, with limits on motor power and assisted speed. No start date has been set. The ACCC\'s recommendations to government are expected in early 2027; the ACCC estimates e-bike injuries and fatalities cost the economy at least $28 million a year. NRMA reported at least 15 Australians died in e-mobility incidents in 2025.',
+      url: 'https://ministers.treasury.gov.au/ministers/andrew-leigh-2025/media-releases/electrical-safety-ministers-advance-national-approach-e',
     },
   ],
 
