@@ -40,7 +40,7 @@ export const nswFacts = {
       title: 'E-bike FAQs',
       tier: 'official',
       published_on: '2026-09-23', // page modified date
-      accessed_on: '2026-12-22',
+      accessed_on: '2027-01-01',
     },
     {
       id: 'src.nsw.release-2026-05-28',
@@ -49,7 +49,7 @@ export const nswFacts = {
       title: 'Fire up the crusher: Illegal e-bike riders on notice over seizures',
       tier: 'official',
       published_on: '2026-05-28',
-      accessed_on: '2026-12-20',
+      accessed_on: '2027-01-01',
     },
   ],
 

@@ -17,7 +17,7 @@ export const vicFacts = {
       publisher: "Victorian Legislation",
       title: "Road Safety Road Rules 2017 (Vic)",
       tier: "primary",
-      accessed_on: "2026-12-20"
+      accessed_on: "2027-01-01"
     },
     {
       id: "src.cth.adr-definitions",
@@ -25,7 +25,7 @@ export const vicFacts = {
       publisher: "Federal Register of Legislation",
       title: "Vehicle Standard (Australian Design Rule – Definitions and Vehicle Categories) 2005 (Cth), compilation C16 (6 Dec 2025)",
       tier: "primary",
-      accessed_on: "2026-12-24"
+      accessed_on: "2027-01-01"
     },
     {
       id: "src.vic.police-ebike-safety",
@@ -34,7 +34,7 @@ export const vicFacts = {
       title: "Electric bike (e-bike) safety",
       tier: "official",
       published_on: "2026-06-15",
-      accessed_on: "2026-12-20"
+      accessed_on: "2027-01-01"
     },
     {
       id: "src.vic.transport-electric-bikes",
@@ -42,7 +42,7 @@ export const vicFacts = {
       publisher: "Department of Transport and Planning (Vic)",
       title: "Electric bikes",
       tier: "official",
-      accessed_on: "2026-12-24"
+      accessed_on: "2027-01-01"
     }
   ],
   facts: [

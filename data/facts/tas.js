@@ -18,7 +18,7 @@ export const tasFacts = {
       publisher: "Tasmanian Legislation",
       title: "Road Rules 2019 (Tas)",
       tier: "primary",
-      accessed_on: "2026-12-20"
+      accessed_on: "2027-01-01"
     },
     {
       id: "src.cth.adr-definitions",
@@ -26,7 +26,7 @@ export const tasFacts = {
       publisher: "Federal Register of Legislation",
       title: "Vehicle Standard (Australian Design Rule – Definitions and Vehicle Categories) 2005 (Cth), compilation C16 (6 Dec 2025)",
       tier: "primary",
-      accessed_on: "2026-12-24"
+      accessed_on: "2027-01-01"
     },
     {
       id: "src.tas.power-assisted-bicycles",
@@ -35,7 +35,7 @@ export const tasFacts = {
       title: "Power assisted bicycles (e-bikes)",
       tier: "official",
       published_on: "2026-07-20",
-      accessed_on: "2026-12-24"
+      accessed_on: "2027-01-01"
     },
     {
       id: "src.tas.rsac-ebikes",
@@ -44,7 +44,7 @@ export const tasFacts = {
       title: "E-bikes in Tasmania",
       tier: "official",
       published_on: "2026-12-08",
-      accessed_on: "2026-12-23"
+      accessed_on: "2027-01-01"
     }
   ],
   facts: [

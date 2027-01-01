@@ -72,10 +72,10 @@ export const sa = {
   },
 
   electricDirtBikes: {
-    text: "Electric bikes with a higher power output, or that work without pedalling, are illegal on South Australian roads and road-related areas. SA Police says electric motorbikes do not comply with the road rules, and may be treated as motor vehicles that need a licence, registration and insurance.",
+    text: "Electric bikes with a higher power output, or that work without pedalling, are illegal on South Australian roads and road-related areas. SA Police warns that some high-powered devices are marketed as e-bikes even though they perform more like motorcycles.",
     source: {
-      label: "SA Police, 7 October 2026",
-      url: "https://www.police.sa.gov.au/sa-police-news-assets/southern-police-district/bikes-seized-and-riders-arrested-at-hove",
+      label: "SA Police, 9 December 2026",
+      url: "https://www.police.sa.gov.au/sa-police-news-assets/front-page-news/gifting-an-e-bike-this-christmas-make-sure-its-legal",
     },
   },
 
@@ -140,6 +140,12 @@ export const sa = {
 
   notices: [
     {
+      date: '9 Dec 2026',
+      title: "Police Urge Parents to Check an E-Bike Is Legal Before Buying",
+      text: "South Australia Police warned that not every device sold as an e-bike is legal on roads and paths. Bikes changed to go past the speed or power limits, and throttle devices that go faster without pedalling, are not compliant. Riders may face enforcement action. Police suggest buying from a reputable retailer that can show the bike meets Australian requirements.",
+      url: 'https://www.police.sa.gov.au/sa-police-news-assets/front-page-news/gifting-an-e-bike-this-christmas-make-sure-its-legal',
+    },
+    {
       date: '26 Jun 2026',
       title: 'SA E-Scooter/PMD Law Review Opens for Public Consultation',
       text: "SA's Department for Infrastructure and Transport opened public consultation (26 June – 16 August 2026) on how the July 2025 PMD laws are working, explicitly covering licensing requirements, speed limits, road network access, minimum age requirements, and police powers to remove or destroy illegal or misused devices.",
@@ -164,10 +170,10 @@ export const sa = {
       url: 'https://www.abc.net.au/news/2026-02-11/e-bike-sellers-fake-compliance-stickers-crackdown/106285924',
     },
     {
-      date: 'Dec 2025 – Nov 2026',
+      date: 'Dec 2025 – Dec 2026',
       title: 'FEDERAL: EN 15194 IMPORT STANDARD, ACCC FUNDING & NATIONAL STANDARD CONSULTATION',
-      text: 'From 24 December 2025, the Commonwealth requires EN 15194:2017 (or later) for all e-bikes imported as bicycles — agreed at the Infrastructure and Transport Ministers\' Meeting. Following the 30 July 2026 Consumer Affairs Ministers\' Meeting, the Government directed the ACCC to build a mandatory national e-bike safety standard under the Australian Consumer Law — the same sale rules in every state and territory, drawing "a firm line against high-powered, high-speed devices." That meeting also noted a separate $6.6 million Federal investment to strengthen Australia\'s broader product safety framework (reporting requirements, recalls, penalties and online-marketplace obligations) — not funding specific to the e-bike standard. On 6 November 2026, Assistant Minister Andrew Leigh announced the ACCC had opened a dedicated public consultation (closed 30 November 2026) on the proposed e-bike standard — covering EN 15194 compliance, power/speed limits, battery and charger safety, conversion kits, second-hand and hire e-bikes, and anti-tampering measures — backed by a separate $4.3 million in the most recent Budget specifically to develop it. Recommendations to government are expected in early 2027; the ACCC estimates e-bike injuries and fatalities cost the economy at least $28 million a year. NRMA reported at least 15 Australians died in e-mobility incidents in 2025.',
-      url: 'https://ministers.treasury.gov.au/ministers/andrew-leigh-2025/media-releases/protecting-australians-unsafe-e-bikes',
+      text: 'From 24 December 2025, the Commonwealth requires EN 15194:2017 (or later) for all e-bikes imported as bicycles — agreed at the Infrastructure and Transport Ministers\' Meeting. Following the 30 July 2026 Consumer Affairs Ministers\' Meeting, the Government directed the ACCC to build a mandatory national e-bike safety standard under the Australian Consumer Law — the same sale rules in every state and territory, drawing "a firm line against high-powered, high-speed devices." That meeting also noted a separate $6.6 million Federal investment to strengthen Australia\'s broader product safety framework (reporting requirements, recalls, penalties and online-marketplace obligations) — not funding specific to the e-bike standard. On 6 November 2026, Assistant Minister Andrew Leigh announced the ACCC had opened a dedicated public consultation (closed 30 November 2026) on the proposed e-bike standard — covering EN 15194 compliance, power/speed limits, battery and charger safety, conversion kits, second-hand and hire e-bikes, and anti-tampering measures — backed by a separate $4.3 million in the most recent Budget specifically to develop it. On 8 December 2026, federal, state and territory electrical safety ministers backed a mandatory national standard covering e-bikes, batteries, chargers, conversion kits and tampering devices, with limits on motor power and assisted speed. No start date has been set. The ACCC\'s recommendations to government are expected in early 2027; the ACCC estimates e-bike injuries and fatalities cost the economy at least $28 million a year. NRMA reported at least 15 Australians died in e-mobility incidents in 2025.',
+      url: 'https://ministers.treasury.gov.au/ministers/andrew-leigh-2025/media-releases/electrical-safety-ministers-advance-national-approach-e',
     },
   ],
 

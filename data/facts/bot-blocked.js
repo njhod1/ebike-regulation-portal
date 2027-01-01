@@ -41,6 +41,11 @@ export const BOT_BLOCKED_HOSTS = [
     blocks: 'HTTP 403 to automated fetches',
     open_with: 'Chrome',
   },
+  {
+    host: 'www.police.sa.gov.au',
+    blocks: 'HTTP 403 to automated fetches; old releases are archived and then return 404',
+    open_with: 'Chrome',
+  },
 ]
 
 /** The list entry for a URL's host, or undefined. */

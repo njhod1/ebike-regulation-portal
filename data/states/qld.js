@@ -56,20 +56,20 @@ export const qld = {
       text: '<strong>Stage 2 in force — tiered age rules apply.</strong> Riders aged <strong>12–15</strong> may only ride under direct parental supervision. Riders aged <strong>16 or over</strong> must hold at least a Queensland <strong>learner\'s driver\'s licence</strong> (interstate/international equivalent recognised) to ride unaccompanied. An exemption exists for people who cannot hold a licence due to a medical condition or disability. Special rules apply for designated areas such as rail trails and mountain bike parks. Under-12s may not ride e-mobility devices in public.',
     },
     {
-      date: 'End Feb 2027',
+      date: '1 Mar 2027',
       color: 'amber',
-      text: '<strong>Device compliance deadline.</strong> All e-bikes must comply with EN 15194 by end of February 2027. Both past and future versions of the EN 15194 standard are accepted. An assurance scheme is being developed to help owners verify compliance. After this date, non-compliant devices can be seized and destroyed by Queensland Police.',
+      text: '<strong>Compliance label required.</strong> An e-bike needs a compliance label to be ridden in public from 1 March 2027. Until 28 February 2027, an existing e-bike without an EN 15194 label can still be used if it is limited to 250W and 25 km/h. Owners can have an eligible bike checked and labelled through the state assurance scheme. High-powered or modified e-bikes are already illegal and can be seized now.',
     },
   ],
 
   compliance: {
     gracePeriod: {
       exists: true,
-      text: 'Existing owners have until the end of February 2027 to ensure their e-bike complies with EN 15194. After this date, Queensland Police can seize and destroy any non-compliant device.',
+      text: 'An existing e-bike without an EN 15194 label can be used until 28 February 2027 if it is limited to 250W and 25 km/h. From 1 March 2027, it needs a compliance label to be ridden in public. High-powered or modified e-bikes get no grace period: police can already seize and destroy them.',
     },
     enStandard: {
-      mandatoryFromDate: 'End Feb 2027',
-      text: 'EN 15194 certification required for all e-bikes used on public roads in Queensland. Both past and future versions of the standard are accepted. The motor must cut out at 25 km/h and power must not exceed 250W.',
+      mandatoryFromDate: '1 Jul 2026',
+      text: 'E-bikes must meet EN 15194 or be verified under the Queensland assurance scheme. Both past and future versions of the standard are accepted. The motor must cut out at 25 km/h and power must not exceed 250W.',
     },
   },
 
@@ -166,16 +166,22 @@ export const qld = {
 
   notices: [
     {
+      date: '21 Dec 2026',
+      title: 'EPAC Assurance Scheme Active: Verification Capped at $70, Label Required From 1 Mar 2027',
+      text: "Queensland's Electrically Power-Assisted Cycle (EPAC) Assurance Scheme is operating, with 27 authorised verifiers (approved bicycle retailers) listed by the Department of Transport and Main Roads across Cairns, Townsville, Mackay, Rockhampton, Gladstone, Toowoomba, Ipswich, Brisbane, Moreton Bay, the Sunshine Coast and the Gold Coast, and more to come — the page was last updated 21 Dec 2026. Owners of eligible e-bikes made before 1 Jul 2026 (250W / 25 km/h, but without an EN 15194 label), and e-trikes or e-bikes adapted for a disability or medical condition, can book an inspection. The pre-screening check is free; a verifier may charge up to $70 for the inspection and label ($50 assessment plus $20 label under the Queensland regulation), and appointments can take a couple of weeks to get. A scheme label does not certify EN 15194 compliance, and EN 15194-labelled bikes don't need verifying. Eligible bikes may keep being used until 28 Feb 2027; from 1 Mar 2027 a compliance label is required to ride in public. If there is no verifier in your council area, the Government is looking at alternatives, including a temporary permit with conditions. Details are due by late January 2027. High-powered or modified devices (for example a 500W bike) are not eligible and can still be seized and destroyed. Bicycle Queensland has said riders shouldn't be charged and that verification must not create financial or administrative barriers.",
+      url: 'https://www.qld.gov.au/transport/safety/rules/wheeled-devices/e-bike-assurance-scheme',
+    },
+    {
+      date: '13 Dec 2026',
+      title: "814 Illegal Devices Seized Since July, Parents Reminded of Fines",
+      text: "The Queensland Government said police had seized 814 non-compliant e-bikes and e-scooters since the new laws began on 1 July 2026, and about 500 had been destroyed. Police issued 3,942 infringement notices and caught 116 riders under the influence of alcohol. The Government reminded parents that they can be fined if they let a child break the rules.",
+      url: 'https://statements.qld.gov.au/statements/106640',
+    },
+    {
       date: '1 Dec 2026',
       title: 'Sunshine Coast: 66 Illegal E-Bikes Seized in Operation Override',
       text: 'Queensland Police reported the results of Operation Override, run from 1 July to 1 October 2026 across the Noosa Heads, Coolum and Maroochydore police divisions as part of the statewide e-mobility operation. Police seized 66 non-compliant devices, used trail bikes and unmarked vehicles for intercepts, and ran education sessions at schools and shopping centres. Police said calls about e-mobility devices have fallen and local hospitals are reporting fewer e-bike crash injuries, but warned against complacency and said prohibited e-bikes will not be tolerated on footpaths and roads.',
       url: 'https://mypolice.qld.gov.au/news/2026/12/01/dozens-of-non-compliant-e-bikes-seized-during-operation-override-sunshine-coast/',
-    },
-    {
-      date: '30 Nov 2026',
-      title: 'EPAC Assurance Scheme Active: Verification Capped at $70, Label Required From 1 Mar 2027',
-      text: "Queensland's Electrically Power-Assisted Cycle (EPAC) Assurance Scheme is operating, with 27 authorised verifiers (approved bicycle retailers) listed by the Department of Transport and Main Roads across Cairns, Townsville, Mackay, Rockhampton, Gladstone, Toowoomba, Ipswich, Brisbane, Moreton Bay, the Sunshine Coast and the Gold Coast, and more to come — the page was last updated 30 Nov 2026. Owners of eligible e-bikes made before 1 Jul 2026 (250W / 25 km/h, but without an EN 15194 label), and e-trikes or e-bikes adapted for a disability or medical condition, can book an inspection. The pre-screening check is free; a verifier may charge up to $70 for the inspection and label ($50 assessment plus $20 label under the Queensland regulation), and appointments can take a couple of weeks to get. A scheme label does not certify EN 15194 compliance, and EN 15194-labelled bikes don't need verifying. Eligible bikes may keep being used until 28 Feb 2027; from 1 Mar 2027 a compliance label is required to ride in public. Owners in rural or remote areas without a nearby verifier are promised alternative arrangements, with details due at the start of 2027. High-powered or modified devices (for example a 500W bike) are not eligible and can still be seized and destroyed. Bicycle Queensland has said riders shouldn't be charged and that verification must not create financial or administrative barriers.",
-      url: 'https://www.qld.gov.au/transport/safety/rules/wheeled-devices/e-bike-assurance-scheme',
     },
     {
       date: '20 Oct 2026',
@@ -214,10 +220,10 @@ export const qld = {
       url: 'https://www.abc.net.au/news/2026-02-11/e-bike-sellers-fake-compliance-stickers-crackdown/106285924',
     },
     {
-      date: 'Dec 2025 – Nov 2026',
+      date: 'Dec 2025 – Dec 2026',
       title: 'FEDERAL: EN 15194 IMPORT STANDARD, ACCC FUNDING & NATIONAL STANDARD CONSULTATION',
-      text: 'From 24 December 2025, the Commonwealth requires EN 15194:2017 (or later) for all e-bikes imported as bicycles — agreed at the Infrastructure and Transport Ministers\' Meeting. Following the 30 July 2026 Consumer Affairs Ministers\' Meeting, the Government directed the ACCC to build a mandatory national e-bike safety standard under the Australian Consumer Law — the same sale rules in every state and territory, drawing "a firm line against high-powered, high-speed devices." That meeting also noted a separate $6.6 million Federal investment to strengthen Australia\'s broader product safety framework (reporting requirements, recalls, penalties and online-marketplace obligations) — not funding specific to the e-bike standard. On 6 November 2026, Assistant Minister Andrew Leigh announced the ACCC had opened a dedicated public consultation (closed 30 November 2026) on the proposed e-bike standard — covering EN 15194 compliance, power/speed limits, battery and charger safety, conversion kits, second-hand and hire e-bikes, and anti-tampering measures — backed by a separate $4.3 million in the most recent Budget specifically to develop it. Recommendations to government are expected in early 2027; the ACCC estimates e-bike injuries and fatalities cost the economy at least $28 million a year. NRMA reported at least 15 Australians died in e-mobility incidents in 2025.',
-      url: 'https://ministers.treasury.gov.au/ministers/andrew-leigh-2025/media-releases/protecting-australians-unsafe-e-bikes',
+      text: 'From 24 December 2025, the Commonwealth requires EN 15194:2017 (or later) for all e-bikes imported as bicycles — agreed at the Infrastructure and Transport Ministers\' Meeting. Following the 30 July 2026 Consumer Affairs Ministers\' Meeting, the Government directed the ACCC to build a mandatory national e-bike safety standard under the Australian Consumer Law — the same sale rules in every state and territory, drawing "a firm line against high-powered, high-speed devices." That meeting also noted a separate $6.6 million Federal investment to strengthen Australia\'s broader product safety framework (reporting requirements, recalls, penalties and online-marketplace obligations) — not funding specific to the e-bike standard. On 6 November 2026, Assistant Minister Andrew Leigh announced the ACCC had opened a dedicated public consultation (closed 30 November 2026) on the proposed e-bike standard — covering EN 15194 compliance, power/speed limits, battery and charger safety, conversion kits, second-hand and hire e-bikes, and anti-tampering measures — backed by a separate $4.3 million in the most recent Budget specifically to develop it. On 8 December 2026, federal, state and territory electrical safety ministers backed a mandatory national standard covering e-bikes, batteries, chargers, conversion kits and tampering devices, with limits on motor power and assisted speed. No start date has been set. The ACCC\'s recommendations to government are expected in early 2027; the ACCC estimates e-bike injuries and fatalities cost the economy at least $28 million a year. NRMA reported at least 15 Australians died in e-mobility incidents in 2025.',
+      url: 'https://ministers.treasury.gov.au/ministers/andrew-leigh-2025/media-releases/electrical-safety-ministers-advance-national-approach-e',
     },
   ],
 

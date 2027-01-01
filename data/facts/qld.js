@@ -17,7 +17,7 @@ export const qldFacts = {
       publisher: "Queensland Legislation",
       title: "Transport Operations (Road Use Management—Road Rules) Regulation 2009",
       tier: "primary",
-      accessed_on: "2026-12-20"
+      accessed_on: "2027-01-01"
     },
     {
       id: "src.qld.road-use-act-1995",
@@ -25,7 +25,7 @@ export const qldFacts = {
       publisher: "Queensland Legislation",
       title: "Transport Operations (Road Use Management) Act 1995",
       tier: "primary",
-      accessed_on: "2026-12-20"
+      accessed_on: "2027-01-01"
     },
     {
       id: "src.qld.police-powers-act-2000",
@@ -33,7 +33,7 @@ export const qldFacts = {
       publisher: "Queensland Legislation",
       title: "Police Powers and Responsibilities Act 2000",
       tier: "primary",
-      accessed_on: "2026-12-20"
+      accessed_on: "2027-01-01"
     },
     {
       id: "src.qld.ebike-rules",
@@ -42,7 +42,7 @@ export const qldFacts = {
       title: "E-Bike rules in Queensland",
       tier: "official",
       published_on: "2026-11-02",
-      accessed_on: "2026-12-18"
+      accessed_on: "2027-01-01"
     }
   ],
   facts: [
